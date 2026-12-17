@@ -8,8 +8,8 @@
 ## Thành viên 2: Huỳnh Gia Bảo
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
-| Tạo mã giảm giá (Claude) | Ghi nhầm tên menu là "Tiếp thị" thay vì "Mã ưu đãi" | Tạo mã `GIAM10` tại WooCommerce → Mã ưu đãi và đặt đơn thử kiểm tra giảm 10% |
-| Bật thanh toán trả tiền mặt (Claude) | Hướng dẫn ban đầu chưa rõ bước tiếp theo sau khi bật | Hỏi lại và đặt đơn thử bằng phương thức trả tiền mặt thành công |
+| Sửa giỏ hàng xem nhanh bị đơ, cập nhật lặp (Claude) | Đoạn mã cập nhật lặp làm giỏ nhanh bị lag hoặc đơ khi mở | Mở kiểm tra trực tiếp trên giỏ nhanh, báo lại hiện tượng để sửa và tải lại trang kiểm tra |
+| Kiểm tra nút tăng/giảm số lượng trong giỏ hàng (Claude) | Ban đầu không báo rõ lý do nút `+` không tăng thêm được khi chạm giới hạn kho | Thử bấm trực tiếp trên giỏ hàng, đối chiếu tồn kho sản phẩm (chỉ còn 2) để xác nhận không phải lỗi |
 | Sửa lỗi giỏ hàng nhanh (Claude) | Các bản sửa chưa chạy thử trên web thật; bản v2/v3 gây tắt-bật khung lặp, thêm chữ "Demo" vào tên sản phẩm hoặc tranh vẽ lại giỏ với mã cũ | Dán mã mới, kiểm tra trên web thật, báo lại hiện tượng để nâng bản sửa cho đến khi giỏ hàng hoạt động ổn (xác nhận nút `+` bị mờ là do tồn kho chỉ còn 2) |
 
 ## Thành viên 3: Hà Hoàng Tú
