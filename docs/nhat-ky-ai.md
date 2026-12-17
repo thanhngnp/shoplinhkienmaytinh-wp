@@ -9,7 +9,7 @@
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
 | Sửa giỏ hàng xem nhanh bị đơ, cập nhật lặp (Claude) | Đoạn mã cập nhật lặp làm giỏ nhanh bị lag hoặc đơ khi mở | Mở kiểm tra trực tiếp trên giỏ nhanh, báo lại hiện tượng để sửa và tải lại trang kiểm tra |
-| Kiểm tra nút tăng/giảm số lượng và xóa sản phẩm trong giỏ hàng (Claude) | Ban đầu chưa giải thích rõ nguyên nhân nút cộng không tăng thêm khi chạm giới hạn tồn kho và chưa bao quát hết các nút thao tác trên dòng sản phẩm | Bấm trực tiếp nút cộng, trừ và nút xóa trên giỏ hàng, đối chiếu tồn kho thực tế (chỉ còn 2) để xác nhận trạng thái giới hạn và kiểm tra sản phẩm được xóa sạch khỏi giỏ |
+| Kiểm tra nút tăng/giảm số lượng và xóa sản phẩm trong giỏ hàng (Claude) | AI trả lời chưa đầy đủ, chưa giải thích rõ giới hạn số lượng sản phẩm theo tồn kho và chưa kiểm tra hết các nút chức năng trong giỏ hàng | Trực tiếp thao tác với các nút tăng, giảm số lượng và xóa sản phẩm trong giỏ hàng. Đối chiếu số lượng sản phẩm với tồn kho thực tế (chỉ còn 2 sản phẩm) để kiểm tra chức năng giới hạn số lượng. Sau đó, kiểm tra lại giỏ hàng để đảm bảo sản phẩm được xóa hoàn toàn khi nhấn nút xóa |
 | Sửa lỗi giỏ hàng nhanh (Claude) | Các bản sửa chưa chạy thử trên web thật; bản v2/v3 gây tắt-bật khung lặp, thêm chữ "Demo" vào tên sản phẩm hoặc tranh vẽ lại giỏ với mã cũ | Dán mã mới, kiểm tra trên web thật, báo lại hiện tượng để nâng bản sửa cho đến khi giỏ hàng hoạt động ổn (xác nhận nút `+` bị mờ là do tồn kho chỉ còn 2) |
 
 ## Thành viên 3: Hà Hoàng Tú (MSSV: 126001394)
