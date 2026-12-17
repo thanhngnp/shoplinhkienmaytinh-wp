@@ -1,9 +1,9 @@
 ## Thành viên 1: Nguyễn Hà Thanh Phong
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
-| Sửa banner, đăng nhập, dải hỗ trợ (Codex) | Sửa chồng nhiều lớp làm mất icon tìm kiếm, lỗi phần đăng nhập, lệch khoảng cách chữ | Chụp màn hình báo lỗi, yêu cầu khôi phục rồi kiểm tra lại trang chủ |
-| Sửa giao diện trang chủ (Codex) | Mã JavaScript hiện thành chữ trên trang do thẻ script bị lồng nhau | Chụp màn hình gửi lại, yêu cầu bỏ thẻ lồng, mở lại trang thấy banner hiển thị |
-| Chỉnh CSS hiển thị trên máy tính bảng và điện thoại (Claude) | Lần đầu viết sai tên lớp CSS (`.shophome` thay vì `.shop-home`) nên không có tác dụng; code sửa khoảng trắng và icon giỏ hàng chưa được thử trên web thật | Kiểm tra trực tiếp trên giao diện/điện thoại, báo lại khoảng trắng dưới 2 ô RAM/SSD và lỗi ẩn icon giỏ hàng để chỉnh lại CSS |
+| Sửa banner, đăng nhập, dải hỗ trợ (Codex) | Sửa giao diện bị chồng lớp, làm mất icon tìm kiếm, lỗi đăng nhập và lệch chữ | Chụp màn hình báo lỗi, yêu cầu khôi phục rồi kiểm tra lại trang chủ |
+| Sửa giao diện trang chủ (Codex) | Mã JavaScript hiển thị thành chữ trên trang do đặt thẻ script sai cách | Chụp màn hình gửi AI, yêu cầu sửa mã và kiểm tra lại banner |
+| Chỉnh CSS hiển thị trên máy tính bảng và điện thoại (Claude) | AI viết sai tên lớp CSS nên giao diện không thay đổi, một số lỗi khoảng trắng và icon giỏ hàng chưa được sửa đúng | Kiểm tra trực tiếp trên giao diện/điện thoại, báo lại khoảng trắng dưới 2 ô RAM/SSD và lỗi ẩn icon giỏ hàng để chỉnh lại CSS |
 
 ## Thành viên 2: Huỳnh Gia Bảo
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
