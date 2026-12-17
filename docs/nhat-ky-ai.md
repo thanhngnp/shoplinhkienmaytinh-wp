@@ -5,7 +5,7 @@
 | Sửa giao diện trang chủ (Codex) | Mã JavaScript hiển thị thành chữ trên trang do đặt thẻ script sai cách | Chụp màn hình gửi AI, yêu cầu sửa mã và kiểm tra lại trang |
 | Chỉnh CSS hiển thị trên máy tính bảng và điện thoại (Claude) | AI viết sai tên lớp CSS nên giao diện không thay đổi, một số lỗi khoảng trắng và icon giỏ hàng chưa được sửa đúng | Kiểm tra trực tiếp trên giao diện/điện thoại, báo lại khoảng trắng dưới 2 ô RAM/SSD và lỗi ẩn icon giỏ hàng để chỉnh lại CSS |
 
-## Thành viên 2: Huỳnh Gia Bảo
+## Thành viên 2: Huỳnh Gia Bảo (MSSV:126000851)
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
 | Sửa lỗi giỏ hàng nhanh (Claude) | AI đưa ra mã sửa lỗi nhưng chưa đảm bảo chạy tốt trên website thật, thậm chí còn phát sinh lỗi mới | đưa mã lên website, kiểm tra, phát hiện lỗi rồi phản hồi cho AI sửa tiếp cho đến khi giỏ hàng hoạt động ổn định. |
