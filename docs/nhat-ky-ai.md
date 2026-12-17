@@ -1,8 +1,8 @@
 ## Thành viên 1: Nguyễn Hà Thanh Phong
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
-| Sửa banner, đăng nhập, dải hỗ trợ (Codex) | Sửa giao diện bị chồng lớp, làm mất icon tìm kiếm, lỗi đăng nhập và lệch chữ | Chụp màn hình báo lỗi, yêu cầu khôi phục rồi kiểm tra lại trang chủ |
-| Sửa giao diện trang chủ (Codex) | Mã JavaScript hiển thị thành chữ trên trang do đặt thẻ script sai cách | Chụp màn hình gửi AI, yêu cầu sửa mã và kiểm tra lại banner |
+| Sửa banner, đăng nhập, dải hỗ trợ (Codex) | Sửa giao diện bị chồng lớp, làm mất icon tìm kiếm, lỗi đăng nhập và lệch chữ | Chụp màn hình báo lỗi, yêu cầu sửa lỗi rồi kiểm tra lại trang chủ |
+| Sửa giao diện trang chủ (Codex) | Mã JavaScript hiển thị thành chữ trên trang do đặt thẻ script sai cách | Chụp màn hình gửi AI, yêu cầu sửa mã và kiểm tra lại trang |
 | Chỉnh CSS hiển thị trên máy tính bảng và điện thoại (Claude) | AI viết sai tên lớp CSS nên giao diện không thay đổi, một số lỗi khoảng trắng và icon giỏ hàng chưa được sửa đúng | Kiểm tra trực tiếp trên giao diện/điện thoại, báo lại khoảng trắng dưới 2 ô RAM/SSD và lỗi ẩn icon giỏ hàng để chỉnh lại CSS |
 
 ## Thành viên 2: Huỳnh Gia Bảo
