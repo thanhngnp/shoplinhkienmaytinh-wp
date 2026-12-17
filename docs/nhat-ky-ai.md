@@ -12,9 +12,9 @@
 | Kiểm tra nút tăng/giảm số lượng trong giỏ hàng (Claude) | Ban đầu không báo rõ lý do nút `+` không tăng thêm được khi chạm giới hạn kho | Thử bấm trực tiếp trên giỏ hàng, đối chiếu tồn kho sản phẩm (chỉ còn 2) để xác nhận không phải lỗi |
 | Sửa lỗi giỏ hàng nhanh (Claude) | Các bản sửa chưa chạy thử trên web thật; bản v2/v3 gây tắt-bật khung lặp, thêm chữ "Demo" vào tên sản phẩm hoặc tranh vẽ lại giỏ với mã cũ | Dán mã mới, kiểm tra trên web thật, báo lại hiện tượng để nâng bản sửa cho đến khi giỏ hàng hoạt động ổn (xác nhận nút `+` bị mờ là do tồn kho chỉ còn 2) |
 
-## Thành viên 3: Hà Hoàng Tú
+## Thành viên 3: Hà Hoàng Tú (MSSV: 126001394)
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
-| Cách đổi màu và chuyển vị trí nút liên hệ Zalo/Facebook (Claude) | Ghi tên menu tiếng Anh "Plugin File Editor" nên không tìm thấy | Chụp màn hình gửi lại, vào đúng mục tiếng Việt "Sửa tệp tin Plugin" để sửa mã màu/vị trí |
-| Gửi form liên hệ nhưng Gmail không nhận được thư (Claude) | Ban đầu đoán do hosting, nhưng thực tế plugin mail chưa được cấp quyền Gmail | Chuyển sang Other SMTP, tự tạo mật khẩu ứng dụng, gửi thử lại và kiểm tra đã nhận được thư |
-| Kiểm tra tìm kiếm và bài viết liên quan trên blog (Claude) | Chưa xác nhận được khung bài liên quan đang lọc theo nội dung hay lấy bài mới nhất cùng chuyên mục | Thử gõ từ khóa "RAM" ở ô Tìm bài viết và mở cuối bài xem khung Bài viết liên quan |
+| Gửi form liên hệ nhưng Gmail không nhận thư (Claude) | Ban đầu đoán do hosting, thực tế do plugin mail chưa được cấp quyền gửi qua Gmail | Chuyển sang Other SMTP, tạo mật khẩu ứng dụng, gửi thử lại và kiểm tra hộp thư đã nhận được mail |
+| Chỉnh nút liên hệ Zalo/Facebook trên web (Claude) | Chỉ đưa gợi ý chung, chưa kiểm tra trực tiếp hiển thị nút trên giao diện thực tế | Vào kiểm tra trực tiếp trên trang web, chỉnh lại thông số nút và tải lại trang xác nhận |
+| Kiểm tra tìm kiếm và bài viết liên quan trên blog (Claude) | Chưa xác nhận được khung bài liên quan đang lọc theo nội dung hay lấy bài mới nhất cùng chuyên mục | Thử gõ "RAM" vào ô Tìm bài viết và mở cuối bài xem khung Bài viết liên quan |
