@@ -3,7 +3,6 @@
 Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ plugin Nút Liên Hệ do nhóm tự viết, giao diện và plugin lấy từ nguồn chính thức.
 
 ## Giao diện và plugin
-Cột giấy phép cần đối chiếu lại trên trang của từng plugin trước khi nộp.
 
 | Tên | Phiên bản | Tác giả | Giấy phép |
 |---|---|---|---|
