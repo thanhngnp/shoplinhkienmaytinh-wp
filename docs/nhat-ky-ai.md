@@ -7,6 +7,13 @@
 | Sửa giao diện trang chủ (Codex) | Mã JavaScript hiện thành chữ trên trang do thẻ script bị lồng nhau | Chụp màn hình gửi lại, yêu cầu bỏ thẻ lồng, mở lại trang thấy banner hiển thị |
 | Thêm nút Liên hệ lên trang chủ (Claude) | Chỉ vào menu WordPress và mục Tùy biến, nhưng trang chủ dùng menu và chân trang viết tay | Mở Elementor, lấy mã trang chủ, thêm link vào menu và chân trang |
 
+## Thành viên 2: Huỳnh Gia Bảo
+| Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
+|---|---|---|
+| Tạo mã giảm giá (Claude) | Ghi nhầm tên menu là "Tiếp thị" thay vì "Mã ưu đãi" | Tạo mã `GIAM10` tại WooCommerce → Mã ưu đãi và đặt đơn thử kiểm tra giảm 10% |
+| Bật thanh toán trả tiền mặt (Claude) | Hướng dẫn ban đầu chưa rõ bước tiếp theo sau khi bật | Hỏi lại và đặt đơn thử bằng phương thức trả tiền mặt thành công |
+| Sửa lỗi giỏ hàng nhanh (Claude) | Các bản sửa chưa chạy thử trên web thật; bản v2/v3 gây tắt-bật khung lặp, thêm chữ "Demo" vào tên sản phẩm hoặc tranh vẽ lại giỏ với mã cũ | Dán mã mới, kiểm tra trên web thật, báo lại hiện tượng để nâng bản sửa cho đến khi giỏ hàng hoạt động ổn (xác nhận nút `+` bị mờ là do tồn kho chỉ còn 2) |
+
 ## Thành viên 3: Hà Hoàng Tú
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
