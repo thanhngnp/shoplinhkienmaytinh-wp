@@ -1,4 +1,4 @@
-## Thành viên 1: Nguyễn Hà Thanh Phong
+## Thành viên 1: Nguyễn Hà Thanh Phong (MSSV:126000859)
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
 | Sửa banner, đăng nhập, dải hỗ trợ (Codex) | Sửa giao diện bị chồng lớp, làm mất icon tìm kiếm, lỗi đăng nhập và lệch chữ | Chụp màn hình báo lỗi, yêu cầu sửa lỗi rồi kiểm tra lại trang chủ |
