@@ -22,10 +22,10 @@ WordPress 7.2, giao diện Astra 4.14.3. Danh sách plugin và giấy phép: [do
 ## Thành viên
 | Họ tên | MSSV | Phần phụ trách |
 |---|---|---|
-| Nguyễn Hà Thanh Phong | 126000859 | Giao diện, trang chủ |
-| Huỳnh Gia Bảo | 126000851 | Sản phẩm, giỏ hàng, thanh toán |
-| Hà Hoàng Tú | 126001394 | Plugin nút liên hệ, form liên hệ |
-| Đinh Hoàng Phong | 126000917 | Bài viết, SEO, bảo mật |
+| Họ tên 1 | MSSV 1 | Giao diện, trang chủ |
+| Họ tên 2 | MSSV 2 | Sản phẩm, giỏ hàng, thanh toán |
+| Họ tên 3 | MSSV 3 | Plugin nút liên hệ, form liên hệ |
+| Họ tên 4 | MSSV 4 | Bài viết, SEO, bảo mật |
 
 ## Giấy phép
 Mã tự viết: GPL-2.0-or-later, xem [LICENSE](LICENSE).
