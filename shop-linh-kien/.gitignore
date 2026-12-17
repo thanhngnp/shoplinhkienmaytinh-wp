@@ -1,0 +1,18 @@
+# Cấu hình và mật khẩu
+wp-config.php
+.env
+claude_desktop_config.json
+*.pdf
+# Bản sao lưu, dữ liệu
+*.sql
+*.zip
+*.log
+backup*/
+# WordPress core và file tải lên
+wp-admin/
+wp-includes/
+wp-content/uploads/
+# Hệ điều hành, trình soạn thảo
+.DS_Store
+Thumbs.db
+.vscode/
