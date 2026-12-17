@@ -17,4 +17,4 @@
 |---|---|---|
 | Gửi form liên hệ nhưng Gmail không nhận thư (Claude) | Ban đầu đoán do hosting, thực tế do plugin mail chưa được cấp quyền gửi qua Gmail | Chuyển sang Other SMTP, tạo mật khẩu ứng dụng, gửi thử lại và kiểm tra hộp thư đã nhận được mail |
 | Chỉnh nút liên hệ Zalo/Facebook trên web (Claude) | Chỉ đưa gợi ý chung, chưa kiểm tra trực tiếp hiển thị nút trên giao diện thực tế | Mở website để kiểm tra, điều chỉnh vị trí và kích thước nút, sau đó tải lại trang để xác nhận nút hiển thị đúng |
-| Kiểm tra tìm kiếm và bài viết liên quan trên blog (Claude) | Chưa xác nhận được khung bài liên quan đang lọc theo nội dung hay lấy bài mới nhất cùng chuyên mục | Thử gõ "RAM" vào ô Tìm bài viết và mở cuối bài xem khung Bài viết liên quan |
+| Kiểm tra chức năng tìm kiếm bài viết và bài viết liên quan (Claude) | Chỉ hướng dẫn cách kiểm tra, chưa nêu kết quả thực tế của chức năng tìm kiếm và hiển thị bài viết liên quan | "Nhập từ khóa ""RAM"" vào ô tìm kiếm, kết quả có hiển thị bài viết phù hợp. Mở một bài viết và kiểm tra thấy các bài viết liên quan cũng hiển thị. Kết luận: Chức năng hoạt động bình thường, không cần sửa" |
