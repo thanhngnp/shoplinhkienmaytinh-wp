@@ -16,5 +16,5 @@
 | Mình hỏi gì | AI sai hoặc thiếu gì | Mình kiểm tra, sửa thế nào |
 |---|---|---|
 | Gửi form liên hệ nhưng Gmail không nhận thư (Claude) | Ban đầu đoán do hosting, thực tế do plugin mail chưa được cấp quyền gửi qua Gmail | Chuyển sang Other SMTP, tạo mật khẩu ứng dụng, gửi thử lại và kiểm tra hộp thư đã nhận được mail |
-| Chỉnh nút liên hệ Zalo/Facebook trên web (Claude) | Chỉ đưa gợi ý chung, chưa kiểm tra trực tiếp hiển thị nút trên giao diện thực tế | Vào kiểm tra trực tiếp trên trang web, chỉnh lại thông số nút và tải lại trang xác nhận |
+| Chỉnh nút liên hệ Zalo/Facebook trên web (Claude) | Chỉ đưa gợi ý chung, chưa kiểm tra trực tiếp hiển thị nút trên giao diện thực tế | Mở website để kiểm tra, điều chỉnh vị trí và kích thước nút, sau đó tải lại trang để xác nhận nút hiển thị đúng |
 | Kiểm tra tìm kiếm và bài viết liên quan trên blog (Claude) | Chưa xác nhận được khung bài liên quan đang lọc theo nội dung hay lấy bài mới nhất cùng chuyên mục | Thử gõ "RAM" vào ô Tìm bài viết và mở cuối bài xem khung Bài viết liên quan |
