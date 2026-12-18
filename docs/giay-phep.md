@@ -1,6 +1,6 @@
 # Giấy phép và nguồn
 
-Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ hai plugin do nhóm tự viết có AI Claude hỗ trợ (Nút Liên Hệ Zalo - Facebook và PC Studio LK), giao diện và plugin lấy từ nguồn chính thức.
+Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ hai plugin do nhóm tự phát triển với sự hỗ trợ của AI (Nút Liên Hệ Zalo - Facebook và PC Studio LK), giao diện và plugin lấy từ nguồn chính thức.
 
 Cập nhật lần cuối: 18/12/2026.
 
@@ -14,8 +14,8 @@ Cập nhật lần cuối: 18/12/2026.
 | Elementor (bản miễn phí) | 4.4.3 | Elementor.com | GPL |
 | Limit Login Attempts Reloaded | 3.4.13 | Limit Login Attempts Reloaded | GPL |
 | Nextend Social Login | 3.1.27 | Nextendweb | GPL |
-| Nút Liên Hệ Zalo - Facebook | 1.0 | Nhóm | GPL-2.0-or-later |
-| PC Studio LK | 1.4.0 | Nhóm | GPL-2.0-or-later |
+| Nút Liên Hệ Zalo - Facebook | 1.0 | Nhóm (mã do Claude viết theo yêu cầu của nhóm) | GPL-2.0-or-later |
+| PC Studio LK | 1.4.0 | Nhóm (mã do Claude viết theo yêu cầu của nhóm) | GPL-2.0-or-later |
 | Simple Custom CSS and JS | 3.56 | SilkyPress.com | GPL |
 | Site Kit by Google | 1.194.0 | Google | Apache-2.0 |
 | Starter Templates | 4.7.14 | Brainstorm Force | GPL |
