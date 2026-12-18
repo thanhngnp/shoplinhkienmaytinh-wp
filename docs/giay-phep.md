@@ -48,7 +48,7 @@ Tổng cộng 53 tệp trong thư viện media. Ảnh sản phẩm của hãng v
 
 ### Ảnh sản phẩm tải lên đợt sau (46 tệp)
 
-Nguồn chung: ảnh sản phẩm trên trang bán lẻ GearVN (gearvn.com), giữ nguyên tên tệp khi tải về. Bản quyền thuộc nhà sản xuất của từng sản phẩm và cửa hàng bán lẻ, dùng cho bài tập học tập, phi thương mại.
+nguồn chủ yếu: GearVN (gearvn.com) và các trang bán lẻ khác
 
 | Nhóm | Sản phẩm | File |
 |---|---|---|
