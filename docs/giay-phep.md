@@ -1,6 +1,6 @@
 # Giấy phép và nguồn
 
-Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ hai plugin do nhóm tự viết (Nút Liên Hệ Zalo - Facebook và PC Studio LK), giao diện và plugin lấy từ nguồn chính thức.
+Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ hai plugin do nhóm tự viết có AI Claude hỗ trợ (Nút Liên Hệ Zalo - Facebook và PC Studio LK), giao diện và plugin lấy từ nguồn chính thức.
 
 Cập nhật lần cuối: 18/12/2026.
 
