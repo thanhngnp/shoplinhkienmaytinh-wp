@@ -1,102 +1,388 @@
-# Giấy phép và nguồn
+# Giấy phép và nguồn tài nguyên
 
-Không sử dụng giao diện hoặc plugin bản nulled (bẻ khóa). Trừ hai plugin do nhóm tự phát triển với sự hỗ trợ của AI (Nút Liên Hệ Zalo - Facebook và PC Studio LK), giao diện và plugin lấy từ nguồn chính thức.
+Shop Linh Kiện Máy Tính · [shoplinhkienmaytinh.id.vn](https://shoplinhkienmaytinh.id.vn/) · Cập nhật ngày 21/12/2026
 
-Cập nhật lần cuối: 18/12/2026.
+Website phục vụ cho mục đích học tập. Nhóm sử dụng WordPress 7.2, giao diện Astra và 26 plugin đang bật. Danh mục dưới đây ghi riêng nguồn phần mềm, ảnh sản phẩm, ảnh tin tức và tài nguyên đi kèm plugin.
 
-## Giao diện và plugin
+## 1. Nguồn phần mềm và cam kết không dùng bản bẻ khóa
 
-| Tên | Phiên bản | Tác giả | Giấy phép |
-|---|---|---|---|
-| Astra (giao diện) | 4.14.5 | Brainstorm Force | GPL |
-| Contact Form 7 | 6.2.6 | Rock Lobster Inc. | GPL |
-| Converter for Media | 6.7.5 | matt plugins | GPL |
-| Elementor (bản miễn phí) | 4.4.3 | Elementor.com | GPL |
-| Limit Login Attempts Reloaded | 3.4.13 | Limit Login Attempts Reloaded | GPL |
-| Nextend Social Login | 3.1.27 | Nextendweb | GPL |
-| Nút Liên Hệ Zalo - Facebook | 1.0 | Nhóm (mã do Claude viết theo yêu cầu của nhóm) | GPL-2.0-or-later |
-| PC Studio LK | 1.4.0 | Nhóm (mã do Claude viết theo yêu cầu của nhóm) | GPL-2.0-or-later |
-| Simple Custom CSS and JS | 3.56 | SilkyPress.com | GPL |
-| Site Kit by Google | 1.194.0 | Google | Apache-2.0 |
-| Starter Templates | 4.7.14 | Brainstorm Force | GPL |
-| UpdraftPlus | 1.26.17 | TeamUpdraft, DavidAnderson | GPL |
-| WooCommerce | 11.4.1 | Automattic | GPL |
-| WP Mail SMTP | 4.11.0 | WP Mail SMTP | GPL |
-| WP Super Cache | 3.1.7 | Automattic | GPL |
-| Yoast SEO | 29.1 | Team Yoast | GPL |
+Nhóm cam kết không sử dụng giao diện hoặc plugin bẻ khóa (nulled). Nhóm sử dụng các bản phân phối chính thức và mã tùy chỉnh cho bài tập, có sự hỗ trợ của AI.
 
-## Hình ảnh
+Ngày 21/12/2026, nhóm kiểm tra 28 plugin đã cài bằng lệnh wp plugin verify-checksums --all qua WPVibe. Cả 15 plugin có dữ liệu đối chiếu đều khớp tệp chuẩn của WordPress.org. Trong đó 14 plugin đang bật và Akismet đang tắt. Không có kết quả báo sai lệch. 12 plugin riêng và Hello Dolly không có dữ liệu đối chiếu. Phép kiểm tra này không bao gồm Astra và không chứng nhận nguồn gốc của các gói chưa kiểm tra.
 
-Tổng cộng 53 tệp trong thư viện media. Ảnh sản phẩm của hãng vẫn thuộc bản quyền của hãng hoặc cửa hàng bán lẻ, nhóm chỉ dùng cho bài tập học tập, phi thương mại. Nếu dùng thương mại cần xin phép hoặc thay bằng ảnh tự chụp.
+Ký hiệu “+” cho phép sử dụng phiên bản giấy phép ghi trong bảng hoặc phiên bản mới hơn. Các mục chỉ ghi GPL chưa xác định phiên bản cụ thể. Xem [GPL v2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), [GPL v3](https://www.gnu.org/licenses/gpl-3.0.html) và [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
-### Ảnh giao diện và mặc định
+| Nền tảng và giao diện đang dùng | Phiên bản | Tác giả | Giấy phép |
+| --- | --- | --- | --- |
+| [WordPress](https://wordpress.org/about/license/) | 7.2 | Cộng đồng WordPress | GPL v2+ |
+| [Astra](https://wordpress.org/themes/astra/) | 4.14.5 | Brainstorm Force | GPL v2+ |
 
-| Ảnh | File | Nguồn | Ghi chú |
-|---|---|---|---|
-| Logo shop | `new-logo-shoplinhkienmt.png` | Do AI tạo ra bằng Google Gemini | Ảnh do AI tạo, dùng cho website học tập |
-| Biểu tượng website (favicon) | `cropped-Bieu-tuong-banh-rang-cong-nghe-toi-gian-1.png` | Do AI tạo ra bằng Google Gemini | Ảnh đã được cắt cho biểu tượng site |
-| Ảnh mặc định sản phẩm | `woocommerce-placeholder.webp` | Có sẵn trong plugin WooCommerce | GPL |
+## 2. Plugin từ WordPress.org đang hoạt động
 
-### Ảnh sản phẩm tải lên đợt đầu
+Bấm tên plugin để xem trang phân phối chính thức. Cột đối chiếu ghi kết quả kiểm tra tệp của phiên bản đã cài.
 
-| Ảnh | File | Nguồn | Ghi chú |
-|---|---|---|---|
-| CPU Intel Core i9-14900K | `intel-i9-14900k-transparent.png` | Ảnh sản phẩm thương mại của Intel, trùng với ảnh trên các trang bán lẻ (VTCOM, Nguyễn Vũ Store) | Bản quyền thuộc Intel, dùng cho bài tập học tập, phi thương mại |
-| Bàn phím Logitech G PRO X TKL | `5fd24b6a-5e37-4f2d-af20-3f3b92d41ae3.png` | Ảnh render của Logitech G, trùng với ảnh trên trang Logitech G Việt Nam và các trang bán lẻ (GEARVN, An Phát Computer) | Bản quyền thuộc Logitech, dùng cho bài tập học tập, phi thương mại |
-| Laptop ASUS ROG Strix G16 (G614) | `strix_g16_g614.png` | Ảnh render của ASUS, trùng với ảnh trên trang ASUS ROG Việt Nam và các trang bán lẻ | Bản quyền thuộc ASUS, dùng cho bài tập học tập, phi thương mại |
-| Vỏ case ASUS ROG G700 | `g700_09_1.png` | Ảnh render của ASUS, trùng với ảnh trên trang ASUS ROG Global và các trang bán lẻ | Bản quyền thuộc ASUS, dùng cho bài tập học tập, phi thương mại |
+| Plugin | Phiên bản | Tác giả | Giấy phép | Đối chiếu |
+| --- | --- | --- | --- | --- |
+| [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) | 6.2.6 | Rock Lobster Inc. | GPL v2+ | Khớp |
+| [Converter for Media](https://wordpress.org/plugins/webp-converter-for-media/) | 6.7.5 | matt plugins | GPL v2+ | Khớp |
+| [Elementor](https://wordpress.org/plugins/elementor/) | 4.4.3 | Elementor.com | GPL v3 | Khớp |
+| [Limit Login Attempts Reloaded](https://wordpress.org/plugins/limit-login-attempts-reloaded/) | 3.4.13 | Limit Login Attempts Reloaded | GPL v2+ | Khớp |
+| [Nextend Social Login](https://wordpress.org/plugins/nextend-facebook-connect/) | 3.1.27 | Nextendweb | GPL v2 | Khớp |
+| [Simple Custom CSS and JS](https://wordpress.org/plugins/custom-css-js/) | 3.56 | SilkyPress | GPL v3 | Khớp |
+| [Site Kit by Google](https://wordpress.org/plugins/google-site-kit/) | 1.194.0 | Google | Apache 2.0 | Khớp |
+| [Starter Templates](https://wordpress.org/plugins/astra-sites/) | 4.7.14 | Brainstorm Force | GPL v2+ | Khớp |
+| [UpdraftPlus - Backup/Restore](https://wordpress.org/plugins/updraftplus/) | 1.26.17 | TeamUpdraft | GPL | Khớp |
+| [Vibe AI (WPVibe)](https://wordpress.org/plugins/vibe-ai/) | 1.25.2 | SeedProd | GPL v2+ | Khớp |
+| [WooCommerce](https://wordpress.org/plugins/woocommerce/) | 11.4.1 | Automattic | GPL v3 | Khớp |
+| [WP Mail SMTP](https://wordpress.org/plugins/wp-mail-smtp/) | 4.11.0 | WP Mail SMTP | GPL v3+ | Khớp |
+| [WP Super Cache](https://wordpress.org/plugins/wp-super-cache/) | 3.1.7 | Automattic | GPL v2+ | Khớp |
+| [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/) | 29.1 | Team Yoast | GPL v3 | Khớp |
 
-### Ảnh sản phẩm tải lên đợt sau (46 tệp)
+## 3. Plugin riêng của dự án đang hoạt động
 
-nguồn chủ yếu: GearVN (gearvn.com) và các trang bán lẻ khác
+Các plugin dưới đây phục vụ riêng cho cửa hàng. Hai khai báo GPL v2+ lấy từ hồ sơ nhóm đã cung cấp. “Chưa xác nhận” nghĩa là hồ sơ hiện có chưa đủ để xác định giấy phép phân phối của mã nguồn. Nhóm cần bổ sung thông tin tác giả và giấy phép trong gói gốc trước khi phân phối lại.
 
-| Nhóm | Sản phẩm | File |
-|---|---|---|
-| Bo mạch chủ | Gigabyte A520M K V2 | `gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png` |
-| Bo mạch chủ | ASUS PRIME B760M-K DDR5 | `gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png` |
-| Bo mạch chủ | MSI PRO A620AM-B EVO DDR5 | `gearvn-bo-mach-chu-msi-pro-a620am-b-evo-ddr5-1_052c92bf33ea4a5d945e9c89e618bffd_grande.png` |
-| Bo mạch chủ | ASUS H610M-F WiFi DDR4 | `gearvn-bo-mach-chu-asus-h610m-f-wifi-ddr4-1_2b21c596acd945e5a83d049bc1d13eaa_grande.png` |
-| Nguồn máy tính | FSP VIC WD 650W | `nguon-may-tinh-fsp-vic-wd-650w-80-plus-white-650w-1_0cab9bb172c3458590310839e97778b6_grande.jpg` |
-| Nguồn máy tính | FSP VIC BD 750W | `nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg` |
-| Nguồn máy tính | ASUS ROG Thor 1200 P3 | `nguon-may-tinh-asus-rog-thor-1200-p3-1200w-platinum-iii-pcie-gen-5-0-1_fc071ebf74f546a59bcb499be93f7a4e_grande.jpg` |
-| Nguồn máy tính | Cooler Master V Platinum 1600 V2 | `coolermaster-v-platinum-1600-v2-1600w-80-plus-platinum-full-modular-1_b282385dec434843831bc0da47fa0555_grande.png` |
-| Nguồn máy tính | MSI MAG A1000GL | `nguon-may-tinh-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w-1_d7f40e0aa2bc436581eab031f0bf0bb8_grande.jpg` |
-| Vỏ case | Xigmatek Pano M Nano 3IF | `gearvn-vo-may-tinh-xigmatek-pano-m-nano-3if-3-fan-1_f5941b2d8c5c4ffea15752e2a8349f23_grande.png` |
-| Vỏ case | Xigmatek MYX 3F | `gearvn-vo-may-tinh-xigmatek-myx-3f-3-fan-1_b048775b11804c8d9cc71c3ebf741a59_grande.png` |
-| Vỏ case | ASUS ROG Hyperion GR701 | `mau_c1d28e0cf491493286fe013d786612e9_grande.jpg` |
-| Vỏ case | Lian Li O11D Mini V2 White | `gearvn-vo-may-tinh-lian-li-o11d-mini-v2-white-1_9d2efe29d3c44e51ba1d2a8b801be725_grande.jpg` |
-| Vỏ case | Tryx Luca L70 | `gearvn-vo-may-tinh-tryx-luca-l70-mid-tower-black-1_ca13bb22803f4fa7a741754cc8cae512_grande.png` |
-| Vỏ case | Jonsbo D300 | `gearvn-vo-may-tinh-jonsbo-d300-black-1_300519c4fc3846a3bb59aa97f52e3de0_grande.jpg` |
-| Vỏ case | Jonsbo Z20 | `gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg` |
-| Tản nhiệt nước AIO | Cooler Master MasterLiquid 360 Atmos Stealth | `gearvn-tan-nhiet-aio-cooler-master-masterliquid-360-atmos-stealth-1_7261bfeb16f94ad19900a400174b701c_grande.png` |
-| Tản nhiệt nước AIO | Lian Li HydroShift LCD 360TL | `o-lian-li-hydroshift-lcd-360tl-wireless-fan-black-g89-ghs2lcd36tb-00-1_3fff502210c649e08d9df4ccf7f54fcb_grande.jpg` |
-| Tản nhiệt nước AIO | ASUS ROG Ryujin III 360 | `gearvn-tan-nhiet-aio-asus-rog-ryujin-iii-360-argb-extreme-white-1_6b97f17b9ea64ff1940ebcd2011a6e3e_grande.png` |
-| Tản nhiệt | Jonsbo TH-240 | `gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg` |
-| Tản nhiệt | Jonsbo TH-360 | `gearvn-tan-nhiet-jonsbo-th-360-black-argb-1_932f4d162f024c51a3af47c761143d28_grande.jpg` |
-| CPU | AMD Ryzen 9 9850X3D | `gearvn-bo-vi-xu-ly-amd-ryzen9-9850x3d-1_517a4efa6cbd4aa5830e9e2387c4bf97_grande.png` |
-| CPU | Intel Core i5-12400F (tray) | `i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.jpg` |
-| CPU | AMD Ryzen 5 dòng 5000 G-Series | `6_1000x1000_4364a13edf984b0698b413bad05c5c67_grande.jpg` |
-| CPU | AMD Ryzen 5 dòng 5000 Series | `4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.jpg` |
-| RAM | Corsair Vengeance RGB 16GB DDR5 6000 | `sair-vengeance-rgb-16gb-1x16gb-6000-ddr5-cmh16gx5m1e6000z36-expo-xmp-1_5ccd10088ed54d25a4fd96f0ed567765_grande.jpg` |
-| RAM | Kingmax Blade X 16GB DDR4 3200 | `gearvn-ram-kingmax-blade-x-1x16gb-ddr4-bus-3200mhz-1_41d9d047789d401cb325830846101c93_grande.png` |
-| RAM | Kingmax Horizon 16GB DDR5 5600 | `gearvn-ram-kingmax-horizon-16gb-ddr5-bus-5600mhz-1_36cdc6a352144e399a494df3e04dca9c_grande.png` |
-| Ổ cứng SSD | SSD Kingston NV3 2TB PCIe 4.0 NVMe M.2 | `5_397497198cbf46a39b2908a6a238c423_grande.jpg` |
-| Ổ cứng SSD | SSD Kingston NV3 1TB PCIe 4.0 NVMe M.2 | `1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.jpg` |
-| Ổ cứng SSD | SSD Kingston NV3 500GB PCIe 4.0 NVMe M.2 | `1_b8d478accb694b42ae38ba7d8565d0de_grande.jpg` |
-| Ổ cứng SSD | Samsung 990 Pro 2TB | `gearvn-o-cung-ssd-samsung-990-pro-2tb-pcie-gen4-nvme-mz-v9p2t0bw-1_c55afd675d144fccb41b146cfb2ef866_grande.png` |
-| Ổ cứng SSD | KingSpec NVMe 512GB | `o-cung-ssd-kingspec-nvme-512gb-ne-512-1_c71fe958171540ff860862e5263722c5_grande.jpg` |
-| Ổ cứng SSD | SSTC SATA III M100 512GB | `o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg` |
-| Card màn hình | Zotac RTX 5060 Ti 8GB Moon White | `card-man-hinh-zotac-geforce-rtx-5060-ti-8gb-moon-white-oc-4_a9be9d0c165c45d4a6cf4384cfae2f49_grande.jpg` |
-| Card màn hình | Sparkle Intel Arc B580 TwinStar OC 12GB | `card-man-hinh-sparkle-intel-arc-b580-twinstar-oc-12gb-gddr6-1_acd5165b13394983b3a4ed918d4f5485_grande.jpg` |
-| Card màn hình | Zotac RTX 5060 Ti 16GB Twin Edge OC | `card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg` |
-| Card màn hình | MSI RTX 5060 Ventus 2X OC 8GB | `card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg` |
-| Card màn hình | Zotac RTX 5070 Ti Solid Core OC 16GB | `card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg` |
-| Card màn hình | Zotac RTX 5080 Solid Core OC 16GB | `card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg` |
-| Card màn hình | Zotac RTX 5050 Twin Edge OC 8GB | `gearvn-card-man-hinh-zotac-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-1_2ee100bc3e28421db69856a4f3d85e12_grande.png` |
-| Quạt tản nhiệt | Corsair RS120 ARGB (bộ 3, trắng) | `bo-3-quat-corsair-rs120-argb-white-reverse-co-9050197-4_e44981ea151b43068c435cb0079cef62_grande.jpg` |
-| Quạt tản nhiệt | Corsair RS120 ARGB (bộ 3, đen) | `bo-3-quat-corsair-rs120-argb-black-reverse-co-9050196-4_2a3e5d07d7ec4e569beb694c573eae75_grande.jpg` |
-| Quạt tản nhiệt | Jonsbo ZA-120 White | `gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png` |
-| Quạt tản nhiệt | Jonsbo ZB-360W White | `gearvn-quat-may-tinh-jonsbo-zb-360w-white-reverse-8_cd1406c5d44e43a5ac0f165722e08f70_grande.png` |
-| Quạt tản nhiệt | Jonsbo ZA-121 | `gearvn-quat-may-tinh-jonsbo-za-121-1_8dc1f379e77042bf90578572e5eefe5c_grande.jpg` |
+| Tên plugin | Phiên bản | Thư mục mã nguồn | Giấy phép |
+| --- | --- | --- | --- |
+| LK – Bố cục và tìm kiếm cửa hàng | 1.4.2 | lk-shop-layout | Chưa xác nhận |
+| LK – Đồng bộ PC Studio và Build PC | 1.1.1 | lk-studio-ui | Chưa xác nhận |
+| Nút Liên Hệ Zalo - Facebook | 1.0 | nut-lien-he | GPL v2+ |
+| PC Studio LK | 1.4.0 | pc-studio-lk | GPL v2+ |
+| PC Studio LK – Bộ lọc thông số | 1.6.0 | lkpc-specs | Chưa xác nhận |
+| PC Studio LK – Di động và SEO | 2.0.0 | lkpc-mobile | Chưa xác nhận |
+| PC Studio LK – Tiện ích cá nhân | 1.9.0 | lkpc-personal | Chưa xác nhận |
+| PC Studio LK – Tư vấn cấu hình | 1.7.0 | lkpc-planner | Chưa xác nhận |
+| PC Studio LK – Điều hướng | 1.5.0 | lkpc-nav | Chưa xác nhận |
+| Shop Linh Kiện – Chân trang chủ | 1.0.0 | lk-footer-home | Chưa xác nhận |
+| Shop Linh Kiện – Mở rộng cửa hàng và chi tiết sản phẩm | 1.0.0 | shop-catalog-width | Chưa xác nhận |
+| Shop Linh Kiện – Mở rộng trang chủ | 1.0.0 | shop-home-width | Chưa xác nhận |
 
-Ảnh sản phẩm của hãng vẫn thuộc bản quyền của hãng, nhóm chỉ dùng cho bài tập học tập. Nếu dùng thương mại cần xin phép hoặc thay ảnh tự chụp. Logo do AI (Google Gemini) tạo.
+Theo hồ sơ gốc, nhóm sử dụng Claude để hỗ trợ viết Nút Liên Hệ Zalo - Facebook và PC Studio LK. Nhóm sử dụng Codex để hỗ trợ tùy chỉnh bố cục, tìm kiếm, giỏ hàng và chức năng Mua ngay.
+
+## 4. Plugin đã cài nhưng đang tắt
+
+| Plugin | Phiên bản | Tác giả | Giấy phép | Đối chiếu |
+| --- | --- | --- | --- | --- |
+| [Akismet Anti-spam: Spam Protection](https://wordpress.org/plugins/akismet/) | 5.7.2 | Automattic | GPL v2+ | Khớp |
+| [Hello Dolly](https://wordpress.org/plugins/hello-dolly/) | 1.7.2 | Matt Mullenweg | GPL | Không có dữ liệu |
+
+## 5. Hình ảnh và phạm vi sử dụng
+
+WordPress báo 151 mục đính kèm. Danh sách này đối chiếu được 117 URL công khai và 34 mục còn lại theo mã và tên. Ảnh trong thư viện có thể được dùng ở nhiều nơi. Các tệp trong plugin được thống kê riêng.
+
+Quy ước A áp dụng cho từng ảnh thương mại trong các bảng bên dưới. Bản quyền thuộc tác giả hoặc chủ thể nắm quyền. Nhóm chưa có tài liệu xác nhận giấy phép sử dụng lại cho các ảnh này. Nhóm ghi nguồn và chỉ sử dụng trong bài tập phi thương mại. Việc ghi nguồn hoặc dùng để học tập không tự cấp quyền sử dụng. Khi cần bằng chứng cấp phép, nhóm phải bổ sung văn bản cho phép hoặc thay bằng ảnh tự chụp hay ảnh có giấy phép phù hợp.
+
+| Tài nguyên | Tệp hoặc nguồn | Giấy phép và ghi chú |
+| --- | --- | --- |
+| Logo cửa hàng | [new-logo-shoplinhkienmt.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/new-logo-shoplinhkienmt.png) | Nhóm tạo bằng Google Gemini theo hồ sơ gốc. [Điều khoản Google](https://policies.google.com/terms?hl=vi) |
+| Biểu tượng website | [cropped-Bieu-tuong-banh-rang-cong-nghe-toi-gian-1.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/cropped-Bieu-tuong-banh-rang-cong-nghe-toi-gian-1.png) | Nhóm tạo bằng Google Gemini rồi cắt ảnh. Áp dụng điều khoản Google. |
+| Ảnh giữ chỗ | [woocommerce-placeholder.webp](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/woocommerce-placeholder.webp) | Tài nguyên WooCommerce theo hồ sơ gốc. Chưa xác nhận giấy phép riêng cho tệp. |
+| Biểu tượng Zalo | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Icon_of_Zalo.svg) | Trang nguồn ghi phạm vi công cộng. Biểu trưng vẫn gắn với nhãn hiệu Zalo. |
+| Biểu tượng Facebook | [Meta](https://about.meta.com/brand/resources/facebook/logo/) | Nhãn hiệu của Meta. Chưa xác nhận nguồn tệp cụ thể. |
+| Phông Inter | [The Inter Project Authors](https://rsms.me/inter/) | SIL Open Font License 1.1. Tệp LICENSE-Inter.txt trong lk-shop-layout. |
+
+## 6. Ảnh chính của 76 sản phẩm
+
+Mỗi dòng dẫn đến sản phẩm và tệp ảnh chính trong WooCommerce. “Hồ sơ” dẫn đến trang đối chiếu mẫu hoặc ảnh trong dữ liệu dự án. Nếu chỉ có trang đối chiếu mẫu thì chưa xác định được nguồn tải ảnh ban đầu. “Mô tả” là nguồn được dẫn trong bài giới thiệu sản phẩm. Các liên kết đến trang hãng hoặc nhà bán lẻ không phải văn bản cấp phép.
+
+| ID | Sản phẩm | Ảnh trong WooCommerce | Nguồn tham chiếu | Quyền |
+| --- | --- | --- | --- | --- |
+| 85 | [Intel Core i9-14900K](https://shoplinhkienmaytinh.id.vn/product/mau-demo-intel-core-i9-14900k/) | [intel-i9-14900k-transparent.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/intel-i9-14900k-transparent.png) | [shoplinhkienmaytinh.id.vn](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/intel-i9-14900k-transparent.png) · Hồ sơ | A |
+| 87 | [AMD Ryzen 7 9800X3D 8 nhân 16 luồng](https://shoplinhkienmaytinh.id.vn/product/demo-amd-ryzen-7-9800x3d-8-nhan-16-luong/) | [lk-87-ryzen-7-9800x3d.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-87-ryzen-7-9800x3d.jpg) | [amd.com](https://www.amd.com/content/dam/amd/en/images/products/processors/ryzen/2900400-ryzen-7-9800x3d-product.jpg) · Hồ sơ | A |
+| 88 | [VGA PNY GeForce RTX 5070 ARGB EPIC-X RGB OC 12 GB (VCG507012TFXXPB1-O)](https://shoplinhkienmaytinh.id.vn/product/demo-geforce-rtx-5070-12gb-gddr7/) | [lk-model-88-vcg507012tfxxpb1-o.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-88-vcg507012tfxxpb1-o.png) | [pny.com](https://www.pny.com/en-eu/geforce-rtx-5070-models) · Hồ sơ | A |
+| 89 | [SSD Samsung 990 PRO 1 TB (MZ-V9P1T0B/AM)](https://shoplinhkienmaytinh.id.vn/product/demo-samsung-990-pro-nvme-ssd-1tb/) | [shop-p89.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p89.jpg) | [samsung.com](https://www.samsung.com/us/business/memory-storage/nvme-ssd/990-pro-pcie-4-0-nvme-ssd-1tb-sku-mz-v9p1t0b-am/) · Hồ sơ | A |
+| 90 | [RAM Kingston FURY Beast DDR5 32 GB 6000 MT/s (KF560C30BBEK2-32)](https://shoplinhkienmaytinh.id.vn/product/demo-kingston-fury-beast-ddr5-32gb-6000mt-s/) | [kingston-fury-beast-2x16-1.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/kingston-fury-beast-2x16-1.jpg) | [kingston.com](https://www.kingston.com/datasheets/KF560C30BBEK2-32.pdf#page=1) · Hồ sơ | A |
+| 102 | [PC ASUS ROG G700 Ryzen 7 8700F RTX 5070 (GM700TZ-PS776)](https://shoplinhkienmaytinh.id.vn/product/demo-pc-gaming-rog-g700-ryzen-7-rtx-5070/) | [lk-model-102-gm700tz-ps776.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-102-gm700tz-ps776.png) | [rog.asus.com](https://rog.asus.com/us/desktops/full-tower/rog-g700-2025-gm700/spec/) · Hồ sơ | A |
+| 103 | [PC ASUS ROG G700 Core Ultra 7 265KF RTX 5070 (G700TF-U732G1TW)](https://shoplinhkienmaytinh.id.vn/product/demo-pc-gaming-rog-g700-core-ultra-7-rtx-5070/) | [lk-103-rog-g700.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-103-rog-g700.png) | [rog.asus.com](https://rog.asus.com/sa-en/desktops/full-tower/rog-g700-2025-g700/spec/) · Hồ sơ | A |
+| 104 | [PC ASUS ROG G700 Core Ultra 9 285K RTX 5080 (G700TF-XS987)](https://shoplinhkienmaytinh.id.vn/product/demo-pc-gaming-rog-g700-core-ultra-9-rtx-5080/) | [lk-model-104-g700tf-xs987.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-104-g700tf-xs987.png) | [rog.asus.com](https://rog.asus.com/ca-en/desktops/full-tower/rog-g700-2025-g700/spec/) · Hồ sơ | A |
+| 106 | [Laptop ASUS ROG Strix G16 RTX 4070 (G614JI-SS74)](https://shoplinhkienmaytinh.id.vn/product/demo-laptop-gaming-asus-rog-strix-g16-rtx-4070/) | [lk-model-106-g614ji-ss74.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-106-g614ji-ss74.png) | [rog.asus.com](https://rog.asus.com/us/laptops/rog-strix/rog-strix-g16-2023-series/spec/) · Hồ sơ | A |
+| 107 | [Laptop ASUS ROG Strix G16 RTX 4080 (G614JZ-N4014W)](https://shoplinhkienmaytinh.id.vn/product/demo-laptop-gaming-asus-rog-strix-g16-rtx-4080/) | [lk-model-107-g614jz-n4014w.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-107-g614jz-n4014w.png) | [rog.asus.com](https://rog.asus.com/no/laptops/rog-strix/rog-strix-g16-2023-series/spec/?config=90NR0D41-M00AR0) · Hồ sơ | A |
+| 108 | [Laptop ASUS ROG Strix G16 RTX 5080 (G615LW-S5016W)](https://shoplinhkienmaytinh.id.vn/product/demo-laptop-gaming-asus-rog-strix-g16-rtx-5080/) | [lk-model-108-g615lw-s5016w.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-108-g615lw-s5016w.png) | [rog.asus.com](https://rog.asus.com/bg/laptops/rog-strix/rog-strix-g16-2025/wtb/) · Hồ sơ | A |
+| 110 | [Bàn phím Logitech G PRO X TKL LIGHTSPEED Black (920-012122)](https://shoplinhkienmaytinh.id.vn/product/demo-ban-phim-gaming-logitech-g-pro-x-tkl/) | [logitech-110-pro-x-tkl.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/logitech-110-pro-x-tkl.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/pro-x-tkl-wireless-keyboard.920-012122) · Hồ sơ | A |
+| 111 | [Bàn phím Logitech G512 Carbon (920-008936)](https://shoplinhkienmaytinh.id.vn/product/demo-ban-phim-gaming-logitech-g512-carbon/) | [lk-model-111-920-008936.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-111-920-008936.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g512-mechanical-gaming-keyboard.920-008936) · Hồ sơ | A |
+| 112 | [Bàn phím Logitech G915 TKL Carbon (920-009495)](https://shoplinhkienmaytinh.id.vn/product/demo-ban-phim-gaming-logitech-g915-tkl/) | [lk-model-112-920-009495.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-112-920-009495.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g915-tkl-wireless.920-009495) · Hồ sơ | A |
+| 115 | [Chuột Logitech G502 X Black (910-006136)](https://shoplinhkienmaytinh.id.vn/product/demo-chuot-gaming-logitech-g502-x-black/) | [lk-model-115-910-006136.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-115-910-006136.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g502-x-wired-lightforce.910-006136) · Hồ sơ | A |
+| 116 | [Chuột Logitech G502 X PLUS Black (910-006160)](https://shoplinhkienmaytinh.id.vn/product/demo-chuot-gaming-logitech-g502-x-plus/) | [lk-model-116-910-006160.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-116-910-006160.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g502-x-plus-wireless-lightforce.910-006160) · Hồ sơ | A |
+| 117 | [Chuột Logitech G PRO X SUPERLIGHT 2 Black (910-006628)](https://shoplinhkienmaytinh.id.vn/product/demo-chuot-gaming-logitech-g-pro-x-superlight-2/) | [lk-model-117-910-006628.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-117-910-006628.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/pro-x2-superlight-wireless-mouse.910-006628) · Hồ sơ | A |
+| 118 | [Màn hình Samsung Odyssey G5 G55C 27 inch 165 Hz (LS27CG552ENXZA)](https://shoplinhkienmaytinh.id.vn/product/demo-man-hinh-gaming-samsung-odyssey-g5-27-inch/) | [shop-p118.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p118.png) | [samsung.com](https://www.samsung.com/us/monitors/gaming/odyssey-g5-g55c-27-inch-165hz-curved-qhd-ls27cg552enxza/) · Hồ sơ | A |
+| 119 | [Màn hình Samsung Odyssey G5 G55C 32 inch 165 Hz (LS32CG552EEXXV)](https://shoplinhkienmaytinh.id.vn/product/demo-man-hinh-gaming-samsung-odyssey-g5-32-inch/) | [lk-model-119-ls32cg552eexxv.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-119-ls32cg552eexxv.png) | [samsung.com](https://www.samsung.com/vn/monitors/gaming/odyssey-g5-g55c-32-inch-165hz-curved-qhd-ls32cg552eexxv/) · Hồ sơ | A |
+| 120 | [Màn hình Samsung Odyssey G5 G55T 34 inch 165 Hz (LC34G55TWWEXXV)](https://shoplinhkienmaytinh.id.vn/product/demo-man-hinh-gaming-samsung-odyssey-g5-34-inch/) | [lk-model-120-lc34g55twwexxv.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-120-lc34g55twwexxv.jpg) | [samsung.com](https://www.samsung.com/vn/monitors/gaming/odyssey-g5-34-inch-165hz-curved-ultra-wqhd-lc34g55twwexxv/) · Hồ sơ | A |
+| 126 | [PC ASUS ROG G700 Ryzen 7 9800X3D RTX 5070 Ti (GM700TZ-PS776Ti)](https://shoplinhkienmaytinh.id.vn/product/demo-pc-gaming-rog-g700-ryzen-7-rtx-5070-ti/) | [lk-126-rog-g700.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-126-rog-g700.png) | [rog.asus.com](https://rog.asus.com/us/desktops/full-tower/rog-g700-2025-gm700/spec/) · Hồ sơ | A |
+| 127 | [PC ASUS ROG G700 Core Ultra 9 285K RTX 5090 (G700TF-9429L)](https://shoplinhkienmaytinh.id.vn/product/demo-pc-gaming-rog-g700-core-ultra-9-rtx-5090/) | [lk-model-127-g700tf-9429l.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-127-g700tf-9429l.png) | [rog.asus.com](https://rog.asus.com/desktops/full-tower/rog-g700-2025-g700/spec/) · Hồ sơ | A |
+| 128 | [Laptop ASUS ROG Strix G16 RTX 5060 (G615LM-RV090W)](https://shoplinhkienmaytinh.id.vn/product/demo-laptop-gaming-rog-strix-g16-rtx-5060/) | [lk-model-128-g615lm-rv090w.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-128-g615lm-rv090w.png) | [rog.asus.com](https://rog.asus.com/laptops/rog-strix/rog-strix-g16-2025/spec/) · Hồ sơ | A |
+| 129 | [Laptop ASUS ROG Strix SCAR 16 G635LX-RW192W RTX 5090](https://shoplinhkienmaytinh.id.vn/product/demo-laptop-gaming-rog-strix-g16-rtx-5090/) | [asus-rog-strix-scar-16-g635lx.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/asus-rog-strix-scar-16-g635lx.png) | [rog.asus.com](https://rog.asus.com/vn/laptops/rog-strix/rog-strix-scar-16-2025/spec/) · Mô tả | A |
+| 130 | [Chuột Logitech G502 X LIGHTSPEED White (910-006187)](https://shoplinhkienmaytinh.id.vn/product/demo-chuot-gaming-logitech-g502-x-lightspeed/) | [lk-model-130-910-006187.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-130-910-006187.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g502-x-wireless-lightforce.910-006187) · Hồ sơ | A |
+| 131 | [Chuột Logitech G PRO X SUPERLIGHT White (910-005944)](https://shoplinhkienmaytinh.id.vn/product/demo-chuot-gaming-logitech-g-pro-x-superlight/) | [shop-910-005944.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-910-005944.png) | [logitechg.com](https://www.logitechg.com/en-sg/shop/p/pro-x-superlight-wireless-mouse.910-005944) · Mô tả | A |
+| 132 | [Bàn phím Logitech G915 X LIGHTSPEED TKL Black (920-012715)](https://shoplinhkienmaytinh.id.vn/product/demo-ban-phim-gaming-logitech-g915-x-tkl/) | [lk-model-132-920-012715.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-132-920-012715.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/g915-x-tkl-wireless.920-012715) · Hồ sơ | A |
+| 133 | [Bàn phím Logitech G PRO X TKL RAPID Black (920-013131)](https://shoplinhkienmaytinh.id.vn/product/demo-ban-phim-gaming-logitech-pro-x-tkl-rapid/) | [lk-model-133-920-013131.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-133-920-013131.png) | [logitechg.com](https://www.logitechg.com/en-us/shop/p/pro-x-tkl-rapid.920-013131) · Hồ sơ | A |
+| 134 | [Màn hình Samsung Odyssey G5 G55C 27 inch 165 Hz (LS27CG552EEXXV)](https://shoplinhkienmaytinh.id.vn/product/demo-man-hinh-gaming-samsung-odyssey-g5-27-inch-165hz/) | [lk-model-134-ls27cg552eexxv.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-model-134-ls27cg552eexxv.png) | [samsung.com](https://www.samsung.com/vn/monitors/gaming/odyssey-g5-g55c-27-inch-165hz-curved-qhd-ls27cg552eexxv/) · Hồ sơ | A |
+| 135 | [Màn hình Samsung Odyssey G5 G55C 32 inch 165 Hz (LS32CG552ENXZA)](https://shoplinhkienmaytinh.id.vn/product/demo-man-hinh-gaming-samsung-odyssey-g5-32-inch-165hz/) | [lk-135-odyssey-g55c-32.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-135-odyssey-g55c-32.png) | [samsung.com](https://www.samsung.com/us/monitors/gaming/32-inch-odyssey-g55c-qhd-165hz-1ms-mprt-curved-gaming-monitor-sku-ls32cg552enxza/?sdsrc=staff) · Hồ sơ | A |
+| 449 | [Mainboard GIGABYTE A520M K V2](https://shoplinhkienmaytinh.id.vn/product/demo-mainboard-gigabyte-a520m-k-v2/) | [gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png) · Mô tả | A |
+| 451 | [Mainboard ASUS PRIME B760M-K (DDR5)](https://shoplinhkienmaytinh.id.vn/product/demo-mainboard-asus-prime-b760m-k-ddr5/) | [gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png) · Mô tả | A |
+| 453 | [Mainboard MSI PRO A620AM-B EVO (DDR5)](https://shoplinhkienmaytinh.id.vn/product/demo-mainboard-msi-pro-a620am-b-evo-ddr5/) | [gearvn-bo-mach-chu-msi-pro-a620am-b-evo-ddr5-1_052c92bf33ea4a5d945e9c89e618bffd_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-msi-pro-a620am-b-evo-ddr5-1_052c92bf33ea4a5d945e9c89e618bffd_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-bo-mach-chu-msi-pro-a620am-b-evo-ddr5-1_052c92bf33ea4a5d945e9c89e618bffd_grande.png) · Mô tả | A |
+| 455 | [Mainboard ASUS PRIME H610M-F WIFI D4 (DDR4)](https://shoplinhkienmaytinh.id.vn/product/demo-mainboard-asus-h610m-f-wifi-ddr4/) | [gearvn-bo-mach-chu-asus-h610m-f-wifi-ddr4-1_2b21c596acd945e5a83d049bc1d13eaa_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-asus-h610m-f-wifi-ddr4-1_2b21c596acd945e5a83d049bc1d13eaa_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-bo-mach-chu-asus-h610m-f-wifi-ddr4-1_2b21c596acd945e5a83d049bc1d13eaa_grande.png) · Mô tả | A |
+| 457 | [Nguồn FSP VIC WD 650W (VIC-650WD)](https://shoplinhkienmaytinh.id.vn/product/demo-nguon-fsp-vic-wd-650w-80-plus-white-650w/) | [nguon-may-tinh-fsp-vic-wd-650w-80-plus-white-650w-1_0cab9bb172c3458590310839e97778b6_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/nguon-may-tinh-fsp-vic-wd-650w-80-plus-white-650w-1_0cab9bb172c3458590310839e97778b6_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/nguon-may-tinh-fsp-vic-wd-650w-80-plus-white-650w-1_0cab9bb172c3458590310839e97778b6_grande.jpg) · Mô tả | A |
+| 459 | [Nguồn FSP VIC BD 750W (VIC-750BD)](https://shoplinhkienmaytinh.id.vn/product/demo-nguon-fsp-vic-bd-750w-80-plus-bronze-750w/) | [nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg) · Mô tả | A |
+| 461 | [Nguồn ASUS ROG Thor 1200W Platinum III](https://shoplinhkienmaytinh.id.vn/product/demo-nguon-asus-rog-thor-1200-p3-1200w-platinum-iii-pcie-gen-5-0/) | [nguon-may-tinh-asus-rog-thor-1200-p3-1200w-platinum-iii-pcie-gen-5-0-1_fc071ebf74f546a59bcb499be93f7a4e_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/nguon-may-tinh-asus-rog-thor-1200-p3-1200w-platinum-iii-pcie-gen-5-0-1_fc071ebf74f546a59bcb499be93f7a4e_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/nguon-may-tinh-asus-rog-thor-1200-p3-1200w-platinum-iii-pcie-gen-5-0-1_fc071ebf74f546a59bcb499be93f7a4e_grande.jpg) · Mô tả | A |
+| 463 | [Nguồn Cooler Master V Platinum 1600 V2 – 1600W – 80 Plus Platinum – Full Modular](https://shoplinhkienmaytinh.id.vn/product/demo-nguon-cooler-master-v-platinum-1600-v2-1600w-80-plus-platinum-full-modular/) | [coolermaster-v-platinum-1600-v2-1600w-80-plus-platinum-full-modular-1_b282385dec434843831bc0da47fa0555_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/coolermaster-v-platinum-1600-v2-1600w-80-plus-platinum-full-modular-1_b282385dec434843831bc0da47fa0555_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/-coolermaster-v-platinum-1600-v2-1600w-80-plus-platinum-full-modular-1_b282385dec434843831bc0da47fa0555_grande.png) · Mô tả | A |
+| 465 | [Nguồn MSI MAG A1000GL PCIE5 1000W 80 PLUS Gold Full Modular](https://shoplinhkienmaytinh.id.vn/product/demo-nguon-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w/) | [msi-mag-a1000gl-pcie5-black.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/msi-mag-a1000gl-pcie5-black.jpg) | [cdn-files.hacom.vn](https://cdn-files.hacom.vn/hacom//Nguon-may-tinh-MSI-MAG-A1000GL-PCIE5-1000W-80-Plus-Gold-2.jpg) · Mô tả | A |
+| 467 | [Case Xigmatek Pano M Nano 3GF Black (EN45523)](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-xigmatek-pano-m-nano-3if-3-fan/) | [shop-en45523.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-en45523.png) | [xigmatek.com](https://www.xigmatek.com/product/pano-m-nano-3gf-en45523/) · Mô tả | A |
+| 469 | [Case Xigmatek Amun 3F Black (EN90533)](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-xigmatek-myx-3f-3-fan/) | [shop-en90533.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-en90533.png) | [xigmatek.com](https://www.xigmatek.com/product/amun-3f/) · Mô tả | A |
+| 471 | [Vỏ case ASUS ROG Hyperion GR701](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-asus-rog-hyperion-gr701/) | [mau_c1d28e0cf491493286fe013d786612e9_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/mau_c1d28e0cf491493286fe013d786612e9_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/mau_c1d28e0cf491493286fe013d786612e9_grande.webp) · Mô tả | A |
+| 473 | [Vỏ case Lian Li O11D Mini V2 White](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-lian-li-o11d-mini-v2-white/) | [gearvn-vo-may-tinh-lian-li-o11d-mini-v2-white-1_9d2efe29d3c44e51ba1d2a8b801be725_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-lian-li-o11d-mini-v2-white-1_9d2efe29d3c44e51ba1d2a8b801be725_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-vo-may-tinh-lian-li-o11d-mini-v2-white-1_9d2efe29d3c44e51ba1d2a8b801be725_grande.jpg) · Mô tả | A |
+| 475 | [Vỏ case TRYX Luca L70 Mid Tower Black](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-tryx-luca-l70-mid-tower-black/) | [gearvn-vo-may-tinh-tryx-luca-l70-mid-tower-black-1_ca13bb22803f4fa7a741754cc8cae512_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-tryx-luca-l70-mid-tower-black-1_ca13bb22803f4fa7a741754cc8cae512_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-vo-may-tinh-tryx-luca-l70-mid-tower-black-1_ca13bb22803f4fa7a741754cc8cae512_grande.png) · Mô tả | A |
+| 477 | [Vỏ case Jonsbo D300 Black](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-jonsbo-d300-black/) | [gearvn-vo-may-tinh-jonsbo-d300-black-1_300519c4fc3846a3bb59aa97f52e3de0_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-jonsbo-d300-black-1_300519c4fc3846a3bb59aa97f52e3de0_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-vo-may-tinh-jonsbo-d300-black-1_300519c4fc3846a3bb59aa97f52e3de0_grande.jpg) · Mô tả | A |
+| 479 | [Vỏ case Jonsbo Z20 Black](https://shoplinhkienmaytinh.id.vn/product/demo-vo-case-jonsbo-z20-black/) | [gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg) · Mô tả | A |
+| 481 | [Tản nhiệt AIO Cooler Master MasterLiquid 360 Atmos Stealth](https://shoplinhkienmaytinh.id.vn/product/demo-tan-nhiet-aio-cooler-master-masterliquid-360-atmos-stealth/) | [gearvn-tan-nhiet-aio-cooler-master-masterliquid-360-atmos-stealth-1_7261bfeb16f94ad19900a400174b701c_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-tan-nhiet-aio-cooler-master-masterliquid-360-atmos-stealth-1_7261bfeb16f94ad19900a400174b701c_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-tan-nhiet-aio-cooler-master-masterliquid-360-atmos-stealth-1_7261bfeb16f94ad19900a400174b701c_grande.png) · Mô tả | A |
+| 483 | [Tản nhiệt AIO Lian Li HydroShift II LCD-C 360TL Black](https://shoplinhkienmaytinh.id.vn/product/demo-tan-nhiet-aio-lian-li-hydroshift-lcd-360tl-wireless-fan-black/) | [o-lian-li-hydroshift-lcd-360tl-wireless-fan-black-g89-ghs2lcd36tb-00-1_3fff502210c649e08d9df4ccf7f54fcb_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/o-lian-li-hydroshift-lcd-360tl-wireless-fan-black-g89-ghs2lcd36tb-00-1_3fff502210c649e08d9df4ccf7f54fcb_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/o-lian-li-hydroshift-lcd-360tl-wireless-fan-black-g89-ghs2lcd36tb-00-1_3fff502210c649e08d9df4ccf7f54fcb_grande.jpg) · Mô tả | A |
+| 485 | [Tản nhiệt AIO ASUS ROG Ryujin III 360 ARGB Extreme White](https://shoplinhkienmaytinh.id.vn/product/demo-tan-nhiet-aio-asus-rog-ryujin-iii-360-argb-extreme-white/) | [gearvn-tan-nhiet-aio-asus-rog-ryujin-iii-360-argb-extreme-white-1_6b97f17b9ea64ff1940ebcd2011a6e3e_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-tan-nhiet-aio-asus-rog-ryujin-iii-360-argb-extreme-white-1_6b97f17b9ea64ff1940ebcd2011a6e3e_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-tan-nhiet-aio-asus-rog-ryujin-iii-360-argb-extreme-white-1_6b97f17b9ea64ff1940ebcd2011a6e3e_grande.png) · Mô tả | A |
+| 487 | [Tản nhiệt Jonsbo TH-240 Black ARGB](https://shoplinhkienmaytinh.id.vn/product/demo-tan-nhiet-jonsbo-th-240-black-argb/) | [gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg) · Mô tả | A |
+| 489 | [Tản nhiệt Jonsbo TH-360 Black ARGB](https://shoplinhkienmaytinh.id.vn/product/demo-tan-nhiet-jonsbo-th-360-black-argb/) | [gearvn-tan-nhiet-jonsbo-th-360-black-argb-1_932f4d162f024c51a3af47c761143d28_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-tan-nhiet-jonsbo-th-360-black-argb-1_932f4d162f024c51a3af47c761143d28_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-tan-nhiet-jonsbo-th-360-black-argb-1_932f4d162f024c51a3af47c761143d28_grande.jpg) · Mô tả | A |
+| 491 | [CPU AMD Ryzen 7 9850X3D](https://shoplinhkienmaytinh.id.vn/product/demo-cpu-amd-ryzen-7-9850x3d/) | [gearvn-bo-vi-xu-ly-amd-ryzen9-9850x3d-1_517a4efa6cbd4aa5830e9e2387c4bf97_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-vi-xu-ly-amd-ryzen9-9850x3d-1_517a4efa6cbd4aa5830e9e2387c4bf97_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-bo-vi-xu-ly-amd-ryzen9-9850x3d-1_517a4efa6cbd4aa5830e9e2387c4bf97_grande.png) · Mô tả | A |
+| 493 | [CPU Intel Core i5-12400F (Tray)](https://shoplinhkienmaytinh.id.vn/product/demo-cpu-intel-core-i5-12400f/) | [i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.webp) · Mô tả | A |
+| 495 | [CPU AMD Ryzen 5 5500GT](https://shoplinhkienmaytinh.id.vn/product/demo-cpu-amd-ryzen-5-5500gt/) | [6_1000x1000_4364a13edf984b0698b413bad05c5c67_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/6_1000x1000_4364a13edf984b0698b413bad05c5c67_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/6_1000x1000_4364a13edf984b0698b413bad05c5c67_grande.webp) · Mô tả | A |
+| 497 | [CPU AMD Ryzen 5 5600GT](https://shoplinhkienmaytinh.id.vn/product/demo-cpu-amd-ryzen-5-5600gt/) | [4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.webp) · Mô tả | A |
+| 499 | [RAM Corsair VENGEANCE RGB DDR5 16 GB (1 × 16 GB) 6000 MT/s CL36](https://shoplinhkienmaytinh.id.vn/product/demo-ram-corsair-vengeance-rgb-16gb-1x16gb-6000-ddr5-cmh16gx5m1e6000z36-expoxmp/) | [corsair-vengeance-1x16-z36.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/corsair-vengeance-1x16-z36.png) | [assets.corsair.com](https://assets.corsair.com/image/upload/c_scale%2Cq_auto%2Cw_1200/products/Memory/vengeance-rgb-amd-ddr5-blk-config/Gallery/Vengeance-RGB-DDR5-2UP-32GB-GRAY_12.png) · Mô tả | A |
+| 501 | [RAM Corsair VENGEANCE LPX DDR4 16 GB 3200 MT/s (CMK16GX4M1E3200C16)](https://shoplinhkienmaytinh.id.vn/product/demo-ram-kingmax-blade-x-1x16gb-ddr4-bus-3200mhz/) | [shop-cmk16gx4m1e3200c16.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-cmk16gx4m1e3200c16.png) | [corsair.com](https://www.corsair.com/eu/en/p/memory/cmk16gx4m1e3200c16/vengeancea-lpx-16gb-1-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16) · Mô tả | A |
+| 503 | [RAM Corsair VENGEANCE DDR5 16 GB 5600 MT/s (CMK16GX5M1B5600C40)](https://shoplinhkienmaytinh.id.vn/product/demo-ram-kingmax-horizon-16gb-ddr5-bus-5600mhz/) | [shop-cmk16gx5m1b5600c40.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-cmk16gx5m1b5600c40.png) | [corsair.com](https://www.corsair.com/us/en/p/memory/cmk16gx5m1b5600c40/vengeance-16gb-1x16gb-ddr5-dram-5600mhz-c40-memory-kit-black-cmk16gx5m1b5600c40) · Mô tả | A |
+| 505 | [SSD Kingston NV3 2 TB (SNV3S/2000G)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-kingston-nv3-2tb-m-2-pcie-nvme-gen4/) | [5_397497198cbf46a39b2908a6a238c423_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/5_397497198cbf46a39b2908a6a238c423_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/5_397497198cbf46a39b2908a6a238c423_grande.webp) · Mô tả | A |
+| 507 | [SSD Kingston NV3 1 TB (SNV3S/1000G)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-kingston-nv3-1tb-m-2-pcie-nvme-gen4/) | [1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.webp) · Mô tả | A |
+| 509 | [SSD Kingston NV3 500 GB (SNV3S/500G)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-kingston-nv3-500gb-m-2-pcie-nvme-gen4/) | [1_b8d478accb694b42ae38ba7d8565d0de_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/1_b8d478accb694b42ae38ba7d8565d0de_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/1_b8d478accb694b42ae38ba7d8565d0de_grande.webp) · Mô tả | A |
+| 511 | [SSD Samsung 990 PRO 2TB PCIe Gen4 NVMe (MZ-V9P2T0BW)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-samsung-990-pro-2tb-pcie-gen4-nvme-mz-v9p2t0bw/) | [gearvn-o-cung-ssd-samsung-990-pro-2tb-pcie-gen4-nvme-mz-v9p2t0bw-1_c55afd675d144fccb41b146cfb2ef866_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-o-cung-ssd-samsung-990-pro-2tb-pcie-gen4-nvme-mz-v9p2t0bw-1_c55afd675d144fccb41b146cfb2ef866_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-o-cung-ssd-samsung-990-pro-2tb-pcie-gen4-nvme-mz-v9p2t0bw-1_c55afd675d144fccb41b146cfb2ef866_grande.png) · Mô tả | A |
+| 513 | [SSD KingSpec NVMe 512GB (NE-512)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-kingspec-nvme-512gb-ne-512/) | [o-cung-ssd-kingspec-nvme-512gb-ne-512-1_c71fe958171540ff860862e5263722c5_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/o-cung-ssd-kingspec-nvme-512gb-ne-512-1_c71fe958171540ff860862e5263722c5_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/o-cung-ssd-kingspec-nvme-512gb-ne-512-1_c71fe958171540ff860862e5263722c5_grande.jpg) · Mô tả | A |
+| 515 | [SSD SSTC MEGAMOUTH M100 512 GB (M100)](https://shoplinhkienmaytinh.id.vn/product/demo-ssd-sstc-sata-iii-m100-512gb/) | [o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg) · Mô tả | A |
+| 517 | [VGA ZOTAC GAMING GeForce RTX 5060 Ti 8 GB Twin Edge OC White Edition (ZT-B50610Q-10A)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-zotac-geforce-rtx-5060-ti-8gb-moon-white-oc/) | [shop-zt-b50610q-10a.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-zt-b50610q-10a.jpg) | [zotacstore.com](https://www.zotacstore.com/us/geforce-rtx-5060-ti-8gb-twin-edge-oc-white-edition) · Mô tả | A |
+| 519 | [VGA SPARKLE Intel Arc B580 GUARDIAN 12 GB (SB580G-12G)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-sparkle-intel-arc-b580-twinstar-oc-12gb-gddr6/) | [shop-sb580g-12g.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-sb580g-12g.jpg) | [sparkle.com.tw](https://www.sparkle.com.tw/files/20250121144118157.pdf) · Mô tả | A |
+| 521 | [VGA ZOTAC GAMING GeForce RTX 5060 Ti 16 GB Twin Edge OC (ZT-B50620H-10A)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc/) | [card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg) · Mô tả | A |
+| 523 | [VGA MSI GeForce RTX 5060 Ventus 2X OC V1 8GB](https://shoplinhkienmaytinh.id.vn/product/demo-vga-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb/) | [card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg) · Mô tả | A |
+| 525 | [VGA ZOTAC GAMING GeForce RTX 5070 Ti SOLID CORE OC 16 GB (ZT-B50710J2-10P)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-zotac-geforce-rtx-5070ti-solid-core-oc-16gb/) | [card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg) · Mô tả | A |
+| 527 | [VGA ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16 GB (ZT-B50800J2-10A)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-zotac-geforce-rtx-5080-solid-core-oc-16gb/) | [card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg) · Mô tả | A |
+| 529 | [VGA ZOTAC GAMING GeForce RTX 5050 Twin Edge OC 8 GB (ZT-B50500H-10A)](https://shoplinhkienmaytinh.id.vn/product/demo-vga-zotac-geforce-rtx-5050-twin-edge-oc-8gb-gddr6/) | [gearvn-card-man-hinh-zotac-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-1_2ee100bc3e28421db69856a4f3d85e12_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-card-man-hinh-zotac-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-1_2ee100bc3e28421db69856a4f3d85e12_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-card-man-hinh-zotac-geforce-rtx-5050-twin-edge-oc-8gb-gddr6-1_2ee100bc3e28421db69856a4f3d85e12_grande.png) · Mô tả | A |
+| 531 | [Bộ 3 quạt Corsair RS120-R ARGB White (CO-9050197-WW)](https://shoplinhkienmaytinh.id.vn/product/demo-bo-3-quat-corsair-rs120-argb-white-reverse-co-9050197-ww/) | [corsair-rs120-r-197-triple.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/corsair-rs120-r-197-triple.png) | [assets.corsair.com](https://assets.corsair.com/image/upload/c_scale%2Cq_auto%2Cw_1200/products/Fans/base-rs-argb-config/Gallery/CO-9050197-WW/CO-9050197-WW_01.png) · Mô tả | A |
+| 533 | [Bộ 3 quạt Corsair RS120-R ARGB Black (CO-9050196-WW)](https://shoplinhkienmaytinh.id.vn/product/demo-bo-3-quat-corsair-rs120-argb-black-reverse-co-9050196-ww/) | [corsair-rs120-r-196-triple.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/corsair-rs120-r-196-triple.png) | [assets.corsair.com](https://assets.corsair.com/image/upload/c_scale%2Cq_auto%2Cw_1200/products/Fans/base-rs-argb-config/Gallery/CO-9050196-WW/CO-9050196-WW_01.png) · Mô tả | A |
+| 535 | [Jonsbo ZA-120 White](https://shoplinhkienmaytinh.id.vn/product/demo-jonsbo-za-120-white/) | [gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png) · Mô tả | A |
+| 537 | [Quạt Jonsbo ZB-360WR White (Reverse)](https://shoplinhkienmaytinh.id.vn/product/demo-jonsbo-zb-360w-white-reverse/) | [gearvn-quat-may-tinh-jonsbo-zb-360w-white-reverse-8_cd1406c5d44e43a5ac0f165722e08f70_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-quat-may-tinh-jonsbo-zb-360w-white-reverse-8_cd1406c5d44e43a5ac0f165722e08f70_grande.png) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-quat-may-tinh-jonsbo-zb-360w-white-reverse-8_cd1406c5d44e43a5ac0f165722e08f70_grande.png) · Mô tả | A |
+| 539 | [Jonsbo ZA-120](https://shoplinhkienmaytinh.id.vn/product/demo-jonsbo-za-120/) | [gearvn-quat-may-tinh-jonsbo-za-121-1_8dc1f379e77042bf90578572e5eefe5c_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-quat-may-tinh-jonsbo-za-121-1_8dc1f379e77042bf90578572e5eefe5c_grande.jpg) | [cdn.hstatic.net](https://cdn.hstatic.net/products/200000722513/gearvn-quat-may-tinh-jonsbo-za-121-1_8dc1f379e77042bf90578572e5eefe5c_grande.jpg) · Mô tả | A |
+
+## 7. Ảnh đại diện của 20 bài Tin tức
+
+Các bài viết đều dẫn nguồn ảnh GEARVN. Bảng ghi ảnh đại diện theo mã tệp WordPress và liên kết nguồn trong từng bài.
+
+| Bài viết | Ảnh đại diện | Nguồn | Quyền |
+| --- | --- | --- | --- |
+| [Màn hình 144Hz chỉ hiện 60Hz trên Windows, cần kiểm tra gì?](https://shoplinhkienmaytinh.id.vn/man-hinh-144hz-chi-hien-60hz/) | [card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb-1_65d4babb42794bdf9848ce2ed8e2fb44_grande.jpg) | [GEARVN](https://gearvn.com/products/card-man-hinh-zotac-geforce-rtx-5070ti-solid-core-oc-16gb) | A |
+| [Chọn case PC nhỏ gọn: đo cả chỗ đặt và đường đi dây](https://shoplinhkienmaytinh.id.vn/chon-case-pc-nho-gon/) | [gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-jonsbo-z20-black-1_5d0a75098bc04d3183459ae5fffe08d3_grande.jpg) | [GEARVN](https://gearvn.com/products/vo-may-tinh-jonsbo-z20-black) | A |
+| [Tản nhiệt AIO 240 hay 360 mm? Đo case trước khi chọn](https://shoplinhkienmaytinh.id.vn/tan-nhiet-aio-240-hay-360/) | [gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-tan-nhiet-jonsbo-th-240-black-argb-1_f29d71e9ab8749e89799bea348bc430c_grande.jpg) | [GEARVN](https://gearvn.com/products/tan-nhiet-jonsbo-th-240-black-argb) | A |
+| [Bố trí quạt case cho PC có 2, 3 hoặc 4 quạt](https://shoplinhkienmaytinh.id.vn/bo-tri-quat-case/) | [gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-quat-may-tinh-jonsbo-za-120-white-1_fa3c211dda6e47a4a77834e7dcef77b6_grande.png) | [GEARVN](https://gearvn.com/products/quat-may-tinh-jonsbo-za-120-white) | A |
+| [Dây nguồn modular có dùng chung giữa hai bộ nguồn không?](https://shoplinhkienmaytinh.id.vn/day-nguon-modular-co-dung-chung-duoc-khong/) | [nguon-may-tinh-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w-1_d7f40e0aa2bc436581eab031f0bf0bb8_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/nguon-may-tinh-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w-1_d7f40e0aa2bc436581eab031f0bf0bb8_grande.jpg) | [GEARVN](https://gearvn.com/products/nguon-may-tinh-msi-mag-a1000gl-pcie5-80-plus-gold-full-modular-1000w) | A |
+| [Nguồn 650W hay 750W? Cách đọc yêu cầu của card đồ họa](https://shoplinhkienmaytinh.id.vn/chon-nguon-650w-hay-750w/) | [nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w-1_d2fc9ad27c36402abbbf2371a3496652_grande.jpg) | [GEARVN](https://gearvn.com/products/nguon-may-tinh-fsp-vic-bd-750w-80-plus-bronze-750w) | A |
+| [Card màn hình có vừa case? Đo 3 khoảng trống này](https://shoplinhkienmaytinh.id.vn/kiem-tra-kich-thuoc-card-man-hinh/) | [card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb-1_a40a16bb137e4cdfb14adcb651f410e3_grande.jpg) | [GEARVN](https://gearvn.com/products/card-man-hinh-zotac-geforce-rtx-5080-solid-core-oc-16gb) | A |
+| [RTX 5060 Ti 8GB hay 16GB cho nhu cầu của bạn?](https://shoplinhkienmaytinh.id.vn/rtx-5060-ti-8gb-hay-16gb/) | [card-man-hinh-zotac-geforce-rtx-5060-ti-8gb-moon-white-oc-4_a9be9d0c165c45d4a6cf4384cfae2f49_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5060-ti-8gb-moon-white-oc-4_a9be9d0c165c45d4a6cf4384cfae2f49_grande.jpg) | [GEARVN](https://gearvn.com/products/card-man-hinh-zotac-geforce-rtx-5060-ti-8gb-moon-white-oc) | A |
+| [Lắp thêm SSD thứ hai: kiểm tra gì để ổ cũ vẫn hoạt động?](https://shoplinhkienmaytinh.id.vn/lap-them-ssd-thu-hai/) | [o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/o-cung-ssd-sstc-sata-iii-m100-512gb-1_7b9aeec338b043e89c25797ba719194d_grande.jpg) | [GEARVN](https://gearvn.com/products/o-cung-ssd-sstc-sata-iii-m100-512gb) | A |
+| [SSD M.2 SATA và NVMe khác nhau ở đâu?](https://shoplinhkienmaytinh.id.vn/ssd-m2-sata-va-nvme/) | [1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/1_1000x1000_9a171c43642d4843b6ebf8b1b11b3bfe_grande.jpg) | [GEARVN](https://gearvn.com/products/o-cung-ssd-kingston-nv3-1tb-m-2-pcie-nvme-gen4) | A |
+| [SSD 500GB, 1TB hay 2TB? Tính theo thư viện của bạn](https://shoplinhkienmaytinh.id.vn/ssd-500gb-1tb-hay-2tb/) | [5_397497198cbf46a39b2908a6a238c423_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/5_397497198cbf46a39b2908a6a238c423_grande.jpg) | [GEARVN](https://gearvn.com/products/o-cung-ssd-kingston-nv3-2tb-m-2-pcie-nvme-gen4) | A |
+| [Cách đọc QVL RAM để tìm đúng bộ nhớ cho mainboard](https://shoplinhkienmaytinh.id.vn/doc-qvl-ram-mainboard/) | [gearvn-ram-kingmax-horizon-16gb-ddr5-bus-5600mhz-1_36cdc6a352144e399a494df3e04dca9c_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-ram-kingmax-horizon-16gb-ddr5-bus-5600mhz-1_36cdc6a352144e399a494df3e04dca9c_grande.png) | [GEARVN](https://gearvn.com/products/ram-kingmax-horizon-16gb-ddr5-bus-5600mhz) | A |
+| [Phân biệt RAM DDR4 và DDR5 khi chọn bo mạch chủ](https://shoplinhkienmaytinh.id.vn/phan-biet-ram-ddr4-ddr5/) | [gearvn-ram-kingmax-blade-x-1x16gb-ddr4-bus-3200mhz-1_41d9d047789d401cb325830846101c93_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-ram-kingmax-blade-x-1x16gb-ddr4-bus-3200mhz-1_41d9d047789d401cb325830846101c93_grande.png) | [GEARVN](https://gearvn.com/products/ram-kingmax-blade-x-1x16gb-ddr4-bus-3200mhz) | A |
+| [RAM 16GB hay 32GB cho máy chơi game và làm việc?](https://shoplinhkienmaytinh.id.vn/ram-16gb-hay-32gb/) | [sair-vengeance-rgb-16gb-1x16gb-6000-ddr5-cmh16gx5m1e6000z36-expo-xmp-1_5ccd10088ed54d25a4fd96f0ed567765_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/sair-vengeance-rgb-16gb-1x16gb-6000-ddr5-cmh16gx5m1e6000z36-expo-xmp-1_5ccd10088ed54d25a4fd96f0ed567765_grande.jpg) | [GEARVN](https://gearvn.com/products/ram-corsair-vengeance-rgb-16gb-1x16gb-6000-ddr5-cmh16gx5m1e6000z36-expo-xmp) | A |
+| [Cách kiểm tra BIOS hỗ trợ CPU trước khi đổi chip](https://shoplinhkienmaytinh.id.vn/kiem-tra-bios-ho-tro-cpu/) | [gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-gigabyte-a520m-k-v2-1_9675cd1a8ac24c73be157c7e4ddc709b_grande.png) | [GEARVN](https://gearvn.com/products/bo-mach-chu-gigabyte-a520m-k-v2) | A |
+| [Core i5-12400F có cần card rời để xuất hình không?](https://shoplinhkienmaytinh.id.vn/core-i5-12400f-can-card-roi-khong/) | [i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/i5_12400f_tray_b7a21a4fc3d44e1fb1389b6e87047586_grande.jpg) | [GEARVN](https://gearvn.com/products/bo-vi-xu-ly-intel-core-i5-12400f-tray) | A |
+| [PC văn phòng không card rời: chọn CPU và cổng hình](https://shoplinhkienmaytinh.id.vn/pc-van-phong-khong-card-roi/) | [4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/4_1000x1000_4c3534e47ea848f6a81c3926e25b79ad_grande.jpg) | [GEARVN](https://gearvn.com/products/bo-vi-xu-ly-amd-ryzen-5-5600gt) | A |
+| [Nâng cấp CPU hay GPU trước khi chơi game bị giật?](https://shoplinhkienmaytinh.id.vn/nang-cap-cpu-hay-gpu/) | [card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1_dac94c44dd544e3294304c03379aa29a_grande.jpg) | [GEARVN](https://gearvn.com/products/card-man-hinh-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-1) | A |
+| [Kiểm tra tương thích linh kiện PC theo 5 cặp dễ nhầm](https://shoplinhkienmaytinh.id.vn/kiem-tra-tuong-thich-linh-kien-pc/) | [gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-bo-mach-chu-asus-prime-b760m-k-ddr5-1_67e5dcc201cc47fd8e7df2b1fe1387ff_grande.png) | [GEARVN](https://gearvn.com/products/bo-mach-chu-asus-prime-b760m-k-ddr5) | A |
+| [Lắp PC theo ngân sách: chia tiền thế nào cho hợp lý?](https://shoplinhkienmaytinh.id.vn/lap-pc-theo-ngan-sach/) | [card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb-1_6c4e1e1337c54b82a76a7aac5ede144d_grande.jpg) | [GEARVN](https://gearvn.com/products/card-man-hinh-msi-geforce-rtx-5060-ventus-2x-oc-v1-8gb) | A |
+
+## 8. Banner, thư viện ảnh chi tiết và đồ họa đi kèm plugin
+
+Gói lk-shop-layout 1.4.2 chứa 100 tệp ảnh và đồ họa. Bảng liệt kê cả biến thể dành cho màn hình nhỏ và các tệp dự phòng. Nguồn lấy từ credits.txt của gói. Các tệp có cùng ảnh gốc được nhóm chung.
+
+| Đường dẫn trong lk-shop-layout | Nguồn | Quyền |
+| --- | --- | --- |
+| 2-1.jpg | [resource.logitechg.com](https://resource.logitechg.com/w_544,h_544,ar_1,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-plus/2026-update/gallery/g502-x-plus-black-lifestyle-gallery-2.jpg) | A |
+| 2-2.jpg | [resource.logitechg.com](https://resource.logitechg.com/w_544,h_544,ar_1,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-plus/2026-update/gallery/g502-x-plus-black-lifestyle-gallery-3.jpg) | A |
+| 5-105.jpg | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/7307645F-321A-46F8-8DED-BEA6BFC2A968/v1/img/gaming/pd.jpg) | A |
+| 5-18.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/7307645F-321A-46F8-8DED-BEA6BFC2A968/v1/img-webp/performance/bg-performance.webp) | A |
+| 6-2.jpg | [nvidia.com](https://www.nvidia.com/content/dam/en-zz/Solutions/geforce/graphic-cards/50-series/5070-family/geforce-rtx-5070-banner-xl-offset-laptop.jpg) | A |
+| g16-mobile.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/E17607E8-B0AA-41B4-AFE2-8F30F0899C3E/w1000/h732) · tham chiếu | A |
+| gallery/1020-2.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/AEEE1638-A7BD-4BC3-A513-4C0E5C8C0526/w1000/h732) | A |
+| gallery/1020-4.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/81C8465C-9502-4E68-9C38-C243E829A495/w1000/h732) | A |
+| gallery/1040-1.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/5ECF0D04-A94B-4877-96A3-3FE4D16FDC30/w1000/h732) | A |
+| gallery/1040-6.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/13346FD3-263C-4796-ADE6-3DC1EE9356A7/w1000/h732) | A |
+| gallery/1040-9.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/C8952BE5-FD3B-4B1F-A320-1EAA62913E26/w1000/h732) | A |
+| gallery/1060-7.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/46D36435-B6F1-4439-A9A6-99BB0B6B4FA8/w1000/h732) | A |
+| gallery/1060-8.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/BF316A15-1961-41A2-ADDD-02673E737743/w1000/h732) | A |
+| gallery/1101-0.png | [resource.logitechg.com](https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-tkl/gallery-3-pro-x-tkl-black-lightspeed-gaming-keyboard.png.png) | A |
+| gallery/1101-1.png | [resource.logitechg.com](https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-tkl/gallery-4-pro-x-tkl-black-lightspeed-gaming-keyboard.png.png) | A |
+| gallery/111-3.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/flying-v-mx-g512/g512-backlit-mechanical-gaming-keyboard4.png) | A |
+| gallery/111-4.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/flying-v-mx-g512/g512-keyboard-hero-2x-nb.png) | A |
+| gallery/112-2.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g915-tkl/g915-tkl-gallery-1-carbon.png) | A |
+| gallery/112-5.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g915-tkl/g915-tkl-gallery-6-carbon.png) | A |
+| gallery/115-10.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-corded/gallery/g502x-corded-gallery-4-black.png) | A |
+| gallery/115-8.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-corded/gallery/g502x-corded-gallery-3-black.png) | A |
+| gallery/116-5.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-plus/2026-update/gallery/g502-x-plus-profile-angle-black-gallery-4.png) | A |
+| gallery/116-6.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-plus/2026-update/gallery/g502-x-plus-3qtr-high-back-angle-black-gallery-5.png) | A |
+| gallery/117-10.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2/new-gallery-assets-2025/pro-x-superlight-2-mice-bottom-angle-black-gallery-6.png) | A |
+| gallery/117-9.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2/new-gallery-assets-2025/pro-x-superlight-2-mice-profile-right-angle-black-gallery-5.png) | A |
+| gallery/1280-10.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/5258974D-3097-4EB5-9EC3-7227E0B38B9B/w1000/h732) | A |
+| gallery/1280-11.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/CBAC212B-4274-4EE5-8881-6CB828BB1924/w1000/h732) | A |
+| gallery/129-4.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/BFB12980-CA0A-4278-8C55-74847FA56F60/w1000/h732) | A |
+| gallery/129-5.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/28B9AEC3-4D5F-4815-8FBE-4B1A7181FBD6/w1000/h732) | A |
+| gallery/129-7.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/3BFA2728-8114-4EDE-B562-61094547CAEC/w1000/h732) | A |
+| gallery/130-5.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-lightspeed/gallery/2026-update/gallery/g502-x-lightspeed-3qtr-high-back-angle-white-gallery-5.png) | A |
+| gallery/130-6.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-lightspeed/gallery/2026-update/gallery/g502-x-lightspeed-top-profile-angle-white-gallery-7.png) | A |
+| gallery/131-1.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight/pro-x-superlight-white-gallery-3.png) | A |
+| gallery/131-3.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight/pro-x-superlight-white-gallery-2.png) | A |
+| gallery/1321-2.png | [resource.logitechg.com](https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g915-x-lightspeed-tkl/gallery/g915-x-tkl-wireless-keyboard-gallery-4-us.png) | A |
+| gallery/1321-4.png | [resource.logitechg.com](https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g915-x-lightspeed-tkl/gallery/g915-x-tkl-wireless-keyboard-tactile-gallery-4-us.png) | A |
+| gallery/133-1.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-tkl-rapid/gallery/pro-x-tkl-rapid-black-gallery-3-us.png) | A |
+| gallery/133-3.png | [resource.logitechg.com](https://resource.logitechg.com/w_800,h_700,ar_8:7,c_pad,q_auto,f_png,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-tkl-rapid/gallery/pro-x-tkl-rapid-black-gallery-5-us.png) | A |
+| gallery/135-5.png | [images.samsung.com](https://images.samsung.com/is/image/samsung/p6pim/us/ls32cg552enxza/gallery/us-gaming-ls32cg552enxza-odyssey-g--g--c-qhd----hz-curved-gaming-monitor-black-552003923?$product-details-jpg$) | A |
+| gallery/135-6.png | [images.samsung.com](https://images.samsung.com/is/image/samsung/p6pim/us/ls32cg552enxza/gallery/us-gaming-ls32cg552enxza-odyssey-g--g--c-qhd----hz-curved-gaming-monitor-black-552003925?$product-details-jpg$) | A |
+| gallery/451-3.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/5f52aec8-debb-463c-84b3-d4e6be8c5cc8/w800/h600) | A |
+| gallery/451-4.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/81ad2b14-600c-44a3-bca0-bf6434565ea3/w800/h600) | A |
+| gallery/455-3.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/7f4ff11d-7aef-4311-b9e2-f903e5eee61f/w800/h600) | A |
+| gallery/455-5.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/e94ac22b-e8e9-4275-b1b2-78988d26963f/w800/h600) | A |
+| gallery/4610-1.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/262F41E1-BF62-4349-BC80-8EA1E233724C/w1000/h732) | A |
+| gallery/4610-9.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/D049D0F4-E11B-4A70-8B25-8A5200B475E1/w1000/h732) | A |
+| gallery/463-3.png | [coolermaster.com](https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw9b1441ee/Assets/v-platinum-1600-v2/large/v-platinum-1600-v2-gallery-04.png) | A |
+| gallery/467-10.png | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Pano-M-Nano_EDM-04.png) | A |
+| gallery/467-2.png | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Pano-M-Nano-產品圖-03.png) | A |
+| gallery/467-7.png | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Pano-M-Nano-產品圖-08.png) | A |
+| gallery/469-2.png | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Amun-3F_EDM-04.png) | A |
+| gallery/469-3.png | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Amun-3F_EDM-06.png) | A |
+| gallery/4710-6.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/B60E16FB-704C-4E8C-817B-B199F866BEBE/w1000/h732) | A |
+| gallery/4710-9.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/EAF89FAA-D477-4E7F-9D19-F1BD0C016092/w1000/h732) | A |
+| gallery/473-1.jpg | [lian-li.com](https://lian-li.com/wp-content/uploads/2025/07/o11dmini_007.jpg) | A |
+| gallery/473-3.jpg | [lian-li.com](https://lian-li.com/wp-content/uploads/2025/07/o11dmini_011.jpg) | A |
+| gallery/477-1.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/2023112877171.webp) | A |
+| gallery/477-3.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/2023112857324.webp) | A |
+| gallery/479-2.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/20243422434.webp) | A |
+| gallery/479-3.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/20243437372.webp) | A |
+| gallery/479-4.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/20243423739.webp) | A |
+| gallery/4811-2.png | [coolermaster.com](https://www.coolermaster.com/on/demandware.static/-/Sites-cooler-master-main/default/dw96e2ea5d/Assets/masterliquid-atmos-stealth-series/large/web-masterliquid-atmos-stealth-series-01-gallery-03.png) | A |
+| gallery/4831-1.jpg | [lian-li.com](https://lian-li.com/wp-content/uploads/2025/05/02-HydroShift-II-LCD-C-360TL_Black.jpg) | A |
+| gallery/4851-2.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/1F645F32-455F-4284-AD58-BFD527B2539A/w1000/h732) | A |
+| gallery/4851-8.png | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/29A21CC8-FC4A-491C-8604-969E9D5D1185/w1000/h732) | A |
+| gallery/4891-1.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/2024111598475.webp) | A |
+| gallery/4891-2.webp | [jonsbo.com](https://www.jonsbo.com/Upfiles/Prod_X/2024111599109.webp) | A |
+| gallery/88-1.png | [d2vfia6k6wrouk.cloudfront.net](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/3-pny-rtx-5070-argb-oc-epic-x-triple-fan-top.png) | A |
+| gallery/88-4.png | [d2vfia6k6wrouk.cloudfront.net](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/6-pny-rtx-5070-argb-oc-epic-x-triple-fan-top-2.png) | A |
+| gallery/88-6.png | [d2vfia6k6wrouk.cloudfront.net](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/8-pny-rtx-5070-argb-oc-epic-x-triple-fan-fr.png) | A |
+| more3-36.jpg | [resource.logitechg.com](https://resource.logitechg.com/w_422,h_220,c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x-tkl-rapid/pro-x-tkl-rapid-feature-05.jpg) | A |
+| press/aio-m.webp, press/aio.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/2dc62967-7296-418e-924a-854580745c9b/v1/video/overview.jpg) | A |
+| press/beast-m.webp, press/beast.webp, press/fury-134.webp, press/memory135.webp | [media.kingston.com](https://media.kingston.com/kingston/key-features/ktc-keyfeatures-memory-beast-ddr5-7-lg.jpg) | A |
+| press/box-m.webp, press/box.webp | [d2vfia6k6wrouk.cloudfront.net](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/11-pny-rtx-5070-argb-oc-epic-x-triple-fan-pk.png) | A |
+| press/gpu-m.webp, press/gpu.webp | [d2vfia6k6wrouk.cloudfront.net](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/5-pny-rtx-5070-argb-oc-epic-x-triple-fan-la.png) | A |
+| press/screen135.webp | [images.samsung.com](https://images.samsung.com/is/image/samsung/p6pim/us/ls27cg552enxza/gallery/us-odyssey-g5-g55c-ls27cg552enxza-550332449?$product-details-jpg$) · tham chiếu | A |
+| press/ssd-m.webp, press/ssd.webp | [images.samsung.com](https://images.samsung.com/is/image/samsung/p6pim/uk/feature/others/uk-feature-990pro-nvme-m2-ssd-553387867?$FB_TYPE_K_JPG$) | A |
+| press/story-135-6.webp | [images.samsung.com](https://images.samsung.com/is/image/samsung/p6pim/us/ls32cg552enxza/gallery/us-gaming-ls32cg552enxza-odyssey-g--g--c-qhd----hz-curved-gaming-monitor-black-552003925?$product-details-jpg$) · tham chiếu | A |
+| press/story-4610-9.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/D049D0F4-E11B-4A70-8B25-8A5200B475E1/w1000/h732) · tham chiếu | A |
+| press/story-467-10.webp | [xigmatek.com](https://www.xigmatek.com/wp-content/uploads/Pano-M-Nano_EDM-04.png) · tham chiếu | A |
+| press/story-479-2.webp | Chưa xác nhận nguồn gốc | A |
+| press/story-4851-2.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/gain/1F645F32-455F-4284-AD58-BFD527B2539A/w1000/h732) · tham chiếu | A |
+| press/studio-m.webp, press/studio.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/87F606EE-FB9D-483A-AE34-FC745A967C99/v2/img/lighting-panel.jpg) | A |
+| press/tower-m.webp, press/tower.webp | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/87F606EE-FB9D-483A-AE34-FC745A967C99/v2/img/rog-hyperion-gr701.png) | A |
+| ram126/ddr5.png | [corsair.com](https://www.corsair.com/ww/en/p/memory/cmk16gx5m1b5600c40/vengeance-16gb-1x16gb-ddr5-dram-5600mhz-c40-memory-kit-black-cmk16gx5m1b5600c40) · tham chiếu | A |
+| ram126/kit.jpg | [kingston.com](https://www.kingston.com/datasheets/KF560C30BBEK2-32.pdf) | A |
+| ram126/lpx.png | [corsair.com](https://www.corsair.com/ww/en/p/memory/cmk16gx4m1e3200c16/vengeancea-lpx-16gb-1-x-16gb-ddr4-dram-3200mhz-c16-memory-kit-black-cmk16gx4m1e3200c16) · tham chiếu | A |
+| ram126/rgb.png | [corsair.com](https://www.corsair.com/ww/en/p/memory/cmh16gx5m1e6000z36/vengeance-rgb-16gb-1x16gb-ddr5-dram-6000mts-cl36-amd-expo-intel-xmp-memory-kit-cmh16gx5m1e6000z36) · tham chiếu | A |
+| ram126/ssd.jpg | [samsung.com](https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-1tb-nvme-pcie-gen-4-mz-v9p1t0b-am/) | A |
+| third0-4.jpg | [dlcdnwebimgs.asus.com](https://dlcdnwebimgs.asus.com/files/media/87F606EE-FB9D-483A-AE34-FC745A967C99/v2/video/structure.jpg) | A |
+| vram.svg | Đồ họa trong mã dự án | Chưa xác nhận |
+
+## 9. Liên kết ảnh ngoài trong nội dung WordPress
+
+Các liên kết này xuất hiện trong nội dung trang hoặc bài viết, kể cả dữ liệu dự phòng. Một số trùng với ảnh ở các bảng trước.
+
+| Tệp ảnh ngoài | Máy chủ | Quyền |
+| --- | --- | --- |
+| [intel-core-i9-14th-gen-raptor-lake-refresh-14900k-11707140003.webp](https://www.ryans.com/storage/products/main/intel-core-i9-14th-gen-raptor-lake-refresh-14900k-11707140003.webp) | ryans.com | A |
+| [6-pny-rtx-5070-argb-oc-epic-x-triple-fan-top-2.png](https://d2vfia6k6wrouk.cloudfront.net/productimages/d3266c6f-d466-41a0-b948-b25f00b01415/images/6-pny-rtx-5070-argb-oc-epic-x-triple-fan-top-2.png) | d2vfia6k6wrouk.cloudfront.net | A |
+| [g512-keyboard-gallery-2-2x-nb.png](https://resource.logitechg.com/w_544%2Ch_466%2Car_7%3A6%2Cc_pad%2Cq_auto%2Cf_auto%2Cdpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/flying-v-mx-g512/g512-keyboard-gallery-2-2x-nb.png) | resource.logitechg.com | A |
+| [g502-x-plus-top-angle-black-gallery-1.png](https://resource.logitechg.com/w_544,h_466,ar_7:6,c_pad,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-plus/2026-update/gallery/g502-x-plus-top-angle-black-gallery-1.png) | resource.logitechg.com | A |
+| [FURY_Beast_Black_DDR5_1-lg.jpg](https://media.kingston.com/kingston/product/FURY_Beast_Black_DDR5_1-lg.jpg) | media.kingston.com | A |
+| [287ad1ec-ecef-40e3-be01-51051ff65ccb.png](https://images.samsung.com/kdp/goods/2022/09/21/287ad1ec-ecef-40e3-be01-51051ff65ccb.png) | images.samsung.com | A |
+
+## 10. Đối chiếu các tệp còn lại trong thư viện
+
+Các mục sau chưa được gắn với bảng ảnh chính, ảnh đại diện hoặc nhận diện ở trên. Không kết luận chúng đã bị xóa hay hoàn toàn không sử dụng.
+
+| ID | Tệp công khai | Nguồn theo hồ sơ | Quyền |
+| --- | --- | --- | --- |
+| 657 | [lk-134-odyssey-g55c-27.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-134-odyssey-g55c-27.png) | Chưa xác nhận nguồn riêng | A |
+| 656 | [lk-127-rog-g700.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-127-rog-g700.png) | Chưa xác nhận nguồn riêng | A |
+| 655 | [lk-128-strix-g16-5060.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-128-strix-g16-5060.png) | Chưa xác nhận nguồn riêng | A |
+| 652 | [lk-108-strix-g16-5080.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-108-strix-g16-5080.png) | Chưa xác nhận nguồn riêng | A |
+| 651 | [lk-106-strix-g16-4070.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-106-strix-g16-4070.png) | Chưa xác nhận nguồn riêng | A |
+| 650 | [lk-102-rog-g700.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-102-rog-g700.png) | Chưa xác nhận nguồn riêng | A |
+| 648 | [lk-107-strix-g16-4080.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-107-strix-g16-4080.png) | Chưa xác nhận nguồn riêng | A |
+| 647 | [lk-104-rog-g700.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-104-rog-g700.png) | Chưa xác nhận nguồn riêng | A |
+| 643 | [logitech-133-pro-x-tkl-rapid.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/logitech-133-pro-x-tkl-rapid.png) | Chưa xác nhận nguồn riêng | A |
+| 642 | [logitech-132-g915-x-tkl.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/logitech-132-g915-x-tkl.png) | Chưa xác nhận nguồn riêng | A |
+| 636 | [logitech-111-g512-carbon.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/logitech-111-g512-carbon.png) | Chưa xác nhận nguồn riêng | A |
+| 635 | [logitech-112-g915-tkl.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/logitech-112-g915-tkl.png) | Chưa xác nhận nguồn riêng | A |
+| 628 | [lk-photo-115.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-photo-115.jpg) | Chưa xác nhận nguồn riêng | A |
+| 626 | [lk-photo-131.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/lk-photo-131.jpg) | Chưa xác nhận nguồn riêng | A |
+| 621 | [shop-p116.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p116.png) | Chưa xác nhận nguồn riêng | A |
+| 620 | [shop-p90.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p90.jpg) | Chưa xác nhận nguồn riêng | A |
+| 619 | [shop-p87.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p87.png) | Chưa xác nhận nguồn riêng | A |
+| 618 | [shop-p115.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p115.jpg) | Chưa xác nhận nguồn riêng | A |
+| 616 | [shop-p119.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p119.jpg) | Chưa xác nhận nguồn riêng | A |
+| 615 | [shop-p120.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p120.jpg) | Chưa xác nhận nguồn riêng | A |
+| 614 | [shop-p117.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p117.jpg) | Chưa xác nhận nguồn riêng | A |
+| 613 | [shop-p131.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p131.jpg) | Chưa xác nhận nguồn riêng | A |
+| 592 | [shop-p441-scaled.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p441-scaled.png) | Chưa xác nhận nguồn riêng | A |
+| 590 | [shop-p130.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p130.png) | Chưa xác nhận nguồn riêng | A |
+| 587 | [shop-p88.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/shop-p88.png) | Chưa xác nhận nguồn riêng | A |
+| 532 | [bo-3-quat-corsair-rs120-argb-black-reverse-co-9050196-4_2a3e5d07d7ec4e569beb694c573eae75_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/bo-3-quat-corsair-rs120-argb-black-reverse-co-9050196-4_2a3e5d07d7ec4e569beb694c573eae75_grande.jpg) | Đợt tải cũ · GEARVN và các nhà bán lẻ, chưa rõ nguồn riêng | A |
+| 530 | [bo-3-quat-corsair-rs120-argb-white-reverse-co-9050197-4_e44981ea151b43068c435cb0079cef62_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/bo-3-quat-corsair-rs120-argb-white-reverse-co-9050197-4_e44981ea151b43068c435cb0079cef62_grande.jpg) | Đợt tải cũ · GEARVN và các nhà bán lẻ, chưa rõ nguồn riêng | A |
+| 518 | [card-man-hinh-sparkle-intel-arc-b580-twinstar-oc-12gb-gddr6-1_acd5165b13394983b3a4ed918d4f5485_grande.jpg](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/card-man-hinh-sparkle-intel-arc-b580-twinstar-oc-12gb-gddr6-1_acd5165b13394983b3a4ed918d4f5485_grande.jpg) | Đợt tải cũ · GEARVN và các nhà bán lẻ, chưa rõ nguồn riêng | A |
+| 468 | [gearvn-vo-may-tinh-xigmatek-myx-3f-3-fan-1_b048775b11804c8d9cc71c3ebf741a59_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-xigmatek-myx-3f-3-fan-1_b048775b11804c8d9cc71c3ebf741a59_grande.png) | Đợt tải cũ · GEARVN và các nhà bán lẻ, chưa rõ nguồn riêng | A |
+| 466 | [gearvn-vo-may-tinh-xigmatek-pano-m-nano-3if-3-fan-1_f5941b2d8c5c4ffea15752e2a8349f23_grande.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/gearvn-vo-may-tinh-xigmatek-pano-m-nano-3if-3-fan-1_f5941b2d8c5c4ffea15752e2a8349f23_grande.png) | Đợt tải cũ · GEARVN và các nhà bán lẻ, chưa rõ nguồn riêng | A |
+| 109 | [5fd24b6a-5e37-4f2d-af20-3f3b92d41ae3.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/5fd24b6a-5e37-4f2d-af20-3f3b92d41ae3.png) | Ảnh render của Logitech G, trùng với ảnh trên trang Logitech G Việt Nam và các trang bán lẻ (GEARVN, An Phát Computer) | A |
+| 105 | [strix_g16_g614.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/strix_g16_g614.png) | Ảnh render của ASUS, trùng với ảnh trên trang ASUS ROG Việt Nam và các trang bán lẻ | A |
+| 101 | [g700_09_1.png](https://shoplinhkienmaytinh.id.vn/wp-content/uploads/2026/12/g700_09_1.png) | Ảnh render của ASUS, trùng với ảnh trên trang ASUS ROG Global và các trang bán lẻ | A |
+
+WordPress còn liệt kê 34 mục qua WPVibe nhưng không trả URL trong danh sách công khai. Tên dưới đây là tiêu đề đính kèm, chưa đủ căn cứ để suy ra định dạng, tác giả hoặc giấy phép.
+
+| ID | Tiêu đề đính kèm | Nguồn và giấy phép |
+| --- | --- | --- |
+| 710 | shop-ct1000t705ssd5 | Chưa xác nhận |
+| 699 | lk-model-434-cp-9020278-na | Chưa xác nhận |
+| 698 | lk-model-439-co-9050109-ww | Chưa xác nhận |
+| 697 | lk-model-436-cp-9020271-na | Chưa xác nhận |
+| 696 | lk-model-422-11330-01-20g | Chưa xác nhận |
+| 694 | lk-model-420-dual-rtx4060-o8g-v2 | Chưa xác nhận |
+| 658 | lk-443-hyperion-gr701 | Chưa xác nhận |
+| 630 | lk-photo-426 | Chưa xác nhận |
+| 629 | lk-photo-431 | Chưa xác nhận |
+| 627 | lk-photo-425 | Chưa xác nhận |
+| 623 | shop-p43 | Chưa xác nhận |
+| 612 | shop-p423 | Chưa xác nhận |
+| 611 | shop-p420 | Chưa xác nhận |
+| 610 | shop-p424 | Chưa xác nhận |
+| 609 | shop-p422 | Chưa xác nhận |
+| 608 | shop-p421 | Chưa xác nhận |
+| 607 | shop-p425 | Chưa xác nhận |
+| 606 | shop-p426 | Chưa xác nhận |
+| 605 | shop-p428 | Chưa xác nhận |
+| 604 | shop-p429 | Chưa xác nhận |
+| 603 | shop-p427 | Chưa xác nhận |
+| 602 | shop-p433 | Chưa xác nhận |
+| 601 | shop-p431 | Chưa xác nhận |
+| 600 | shop-p430 | Chưa xác nhận |
+| 599 | shop-p435 | Chưa xác nhận |
+| 598 | shop-p432 | Chưa xác nhận |
+| 597 | shop-p436 | Chưa xác nhận |
+| 596 | shop-p439 | Chưa xác nhận |
+| 595 | shop-p440 | Chưa xác nhận |
+| 594 | shop-p442 | Chưa xác nhận |
+| 593 | shop-p438 | Chưa xác nhận |
+| 591 | shop-p437 | Chưa xác nhận |
+| 589 | shop-p443 | Chưa xác nhận |
+| 588 | shop-p434 | Chưa xác nhận |
+
+## 11. Dữ liệu gốc và cách đối chiếu
+
+Nguồn kiểm kê gồm danh sách plugin và giao diện trong WordPress, báo cáo WPVibe ngày 21/12/2026, tài liệu nhóm ngày 18/12/2026, [danh sách sản phẩm](https://shoplinhkienmaytinh.id.vn/wp-json/wc/store/v1/products?per_page=100), [bài viết](https://shoplinhkienmaytinh.id.vn/wp-json/wp/v2/posts?per_page=100) và [thư viện ảnh](https://shoplinhkienmaytinh.id.vn/wp-json/wp/v2/media?per_page=100). Giấy phép phần mềm được ghi theo thông tin trong gói cài hoặc hồ sơ nhóm. Giấy phép phần mềm không tự áp dụng cho ảnh nhập từ bên ngoài.
+
+Kết quả đối chiếu từng plugin được ghi ở các bảng trên. Khi thay ảnh, cần ghi lại đường dẫn ảnh gốc, tác giả và bằng chứng về quyền sử dụng.
