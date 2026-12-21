@@ -50,7 +50,7 @@ function nlh_show_buttons() {
 	$facebook = get_option( 'nlh_facebook' );
 	$style    = 'display:block;padding:12px 18px;border-radius:30px;color:#fff;text-decoration:none;font-weight:700;';
 
-	echo '<div style="position:fixed;right:16px;bottom:16px;z-index:9999;display:flex;flex-direction:column;gap:8px;">';
+	echo '<div style="position:fixed;left:16px;bottom:16px;z-index:9999;display:flex;flex-direction:column;gap:8px;">';
 	if ( $zalo ) {
 		echo '<a style="' . esc_attr( $style . 'background:#0068ff;' ) . '" href="' . esc_url( 'https://zalo.me/' . $zalo ) . '" target="_blank" rel="noopener">Zalo</a>';
 	}
